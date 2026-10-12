@@ -1,0 +1,56 @@
+# Troubleshooting
+
+## GZDoom is not found
+
+If Play says "GZDoom is not installed", install it, then press Play again. Editing works meanwhile. Remixing a game's own map needs GZDoom too, because WadSmith reads the engine's own rules for what each line does.
+
+- Install it from your distribution (the package is `gzdoom`; on Debian and Ubuntu, `sudo apt install gzdoom`), or from Flathub as `org.zdoom.GZDoom`.
+- WadSmith looks for `gzdoom` or `uzdoom` on your path, and for the Flathub GZDoom. UZDoom works too.
+
+See [Installing](Installing).
+
+## No games found
+
+The start screen says "No games found yet" when WadSmith finds no game data.
+
+- Press **Add a folder...** (also in [Preferences](Preferences), under GAME FOLDERS) and choose the folder your games are in.
+- Or press **Get Freedoom**. WadSmith downloads it, checks it and keeps it in its own games folder, `~/.local/share/wadsmith/games/freedoom`. If the download fails, put `freedoom1.wad` and `freedoom2.wad` in a folder yourself and add that folder.
+
+Adding a folder makes WadSmith look again.
+
+## The game shows a checkerboard
+
+A checkerboard in the game means a wall, floor or ceiling uses a texture name the game does not have. WadSmith warns about it before you play ("a picture the game does not have"), and after a Play it names the missing texture and where it is used. Open **Problems**, press **Show**, and drop a texture from the **Textures** shelf there. Textures from your other games are copied into the project when you drop them. See [Things, Textures and Shelves](Things-Textures-and-Shelves).
+
+## Play from here will not start
+
+It starts where the 3D view stands, so turn on 3D first. If the spot is outside the map, or the player does not fit there, WadSmith says so; walk or fly the view into a room.
+
+## The Game's view stays plain or black
+
+The Game's view asks GZDoom for a picture on a private screen. If the picture comes back black, WadSmith switches to the software renderer from then on and writes a line in the log.
+
+## "Your changes could not be kept"
+
+The status bar shows this, or the reason WadSmith gives, when a change could not be written to the project. The log has more. If it keeps happening, report it (below).
+
+## A project will not open
+
+- "Is not a WadSmith project": the folder has no `wadsmith.json`. Pick the project folder itself.
+- "Saved by a newer WadSmith": update WadSmith.
+
+## Where the log is
+
+- WadSmith: `~/.local/state/wadsmith/logs/wadsmith.log`. Earlier runs are kept beside it, numbered. With `--portable DIR` it is `DIR/state/logs/wadsmith.log`.
+- The last game run: `~/.local/share/wadsmith/engine/last-play.log` (under `DIR/data` in portable mode).
+
+Run `wadsmith --version` to see which version you have. See [Projects and Files](Projects-and-Files).
+
+## Reporting a problem
+
+WadSmith is early, so please report what you find in [GitHub Issues](https://github.com/codingncaffeine/WadSmith/issues). Say:
+
+1. What you did, and what you expected to happen.
+2. The version from `wadsmith --version`, and your distribution and whether you use X11 or Wayland.
+3. The end of `wadsmith.log`.
+4. If it is about one map, whether it happens in a new map too.

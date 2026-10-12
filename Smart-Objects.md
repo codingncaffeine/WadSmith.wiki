@@ -1,0 +1,59 @@
+# Smart Objects
+
+Doors, lifts, stairs, windows, switches, secrets, teleporters, exits, lights, platforms and water are made with a click and stay editable. WadSmith also recognises them in maps made elsewhere. Click one and the Inspector names it and shows its settings. Tool keys here are the WadSmith keys; see [Keyboard Shortcuts](Keyboard-Shortcuts).
+
+## Doors
+
+Pick **Door** (D) and click the wall between two rooms. It becomes a door that opens when the player uses it, with the game's door and track textures. For a classic doorway, draw a short corridor between the rooms first.
+
+Inspector settings:
+
+- **Speed** - Normal or Fast.
+- **After opening** - Closes again, or Stays open.
+- **Locked with** - the key the player needs (Doom family maps). The card or the skull of that colour both work.
+- **Monsters open it too**, **Starts open**.
+- **Opens to** and **Opened from** - what the door does, shown for information.
+
+When the map has no key of that colour yet, **Place the ... key** puts one where the player reaches it first; otherwise **Select its key** finds it.
+
+**Remote doors:** press **Add a switch that opens it**, then click a solid wall. Part of it becomes a switch, and the door gets a tag.
+
+## Switches
+
+A switch's Inspector has **Select what it works on** (dashed lines join it to its targets), **Works again and again**, and **Not a switch**.
+
+## Lifts
+
+Click a room whose floor is higher than the room beside it and press **Make it a lift**. Using its wall from below brings it down. Settings: **Speed**, **Waits down for** (seconds), **Monsters set it off too**, and information on where it goes down to and what sets it off. **Add a switch that lowers it** works like the door's switch.
+
+## Stairs
+
+Pick **Stairs** (S) and drag from the bottom of a staircase to the top. WadSmith cuts steps the player can climb. Settings: **Select all the steps**, **Steps**, **Each step rises**, **Even the steps out**.
+
+## Windows
+
+Pick **Window** (W) and drag along a wall, or click it. Settings: **Sill height** (more than 24 above a floor, the player cannot climb in), **Top height**, and **Nothing walks or flies through**.
+
+## Secrets
+
+Draw a small room off another, click it and press **Make it a secret**. Finding it counts toward the secrets at the end of the map. Settings: **Hidden on the in-game map**, **Make its door look like the wall**, **Not a secret**.
+
+## Keys
+
+Drag a key from the **Objects** shelf (group **Keys**) into a room the player reaches without going through its door. Click a key and press **Select the doors it opens** to check.
+
+## Teleporters
+
+Pick **Teleport** (T), click the room to step on, then the spot the player arrives at. Or select a room and press **Make it a teleport pad**. Settings: **Select where it goes**, **Monsters are sent too**, **Works again and again**, **Not a teleporter**. The arrival spot has **Select the walls that send here**.
+
+## Exits
+
+Click a solid wall and press **Make it the exit switch**. On a wall between two areas the button is **End the map when walked across**. An exit's **Goes to** chooses The next map or The secret map. **Not an exit** removes it.
+
+## Lights
+
+Pick **Light** (L) and click in a room. Settings: **Colour**, **Exact colour**, **Reach**, **Shines** (Steady, Pulsing, Flickering, Flickering at random), **Second reach**, **Height above floor**, **Soft edge**.
+
+## Platforms and water
+
+Select a room. **Add a floating platform** adds a slab across the whole room that the player walks under and stands on; the room must be tall enough. **Fill it with water** adds see-through water the player swims in, its surface 32 above the floor. Settings: **It is** (Solid, Water, Passable), **Bottom**, **Top**, **See-through**, and textures for the top, underside and sides. **Remove the platform** or **Drain the water** takes it away. The game reads a platform from a little control room outside the map; **Select its control room** shows it.

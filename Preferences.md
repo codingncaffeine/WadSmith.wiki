@@ -1,0 +1,35 @@
+# Preferences
+
+Open Preferences with the **Preferences** button on the start screen or in the editor's top bar, with Ctrl+, (F5 with the Doom Builder keys), or from the command palette. Every change is saved at once. **Done**, or Esc, closes it.
+
+## Display
+
+- **Larger text and controls** - makes everything a quarter bigger. It is easier to read on a small or far-away screen, such as a handheld or a TV.
+- **Use the desktop's own title bar** - your desktop draws the window's title bar and buttons instead of WadSmith. It takes effect the next time WadSmith starts.
+
+## Teaching
+
+These are set by the question on the start screen, and you can change them here at any time.
+
+- **Show tips in the status bar** - a short tip at the bottom of the editor about the next thing worth trying. Each one stops once you have done what it teaches.
+- **Show the tips again** - starts the tips again from the first one.
+- **Invite me to the Guide** - controls the **Guided first map** button on each game of the start screen. The **Guide** button and Ctrl+K open every chapter either way.
+- **Tooltips** - how much a tooltip says: **Full**, **Brief: the first sentence**, or **Off**. Nothing else changes.
+- **Celebrate your firsts** - a small card the first time your map comes back from the game. Nothing else changes when it is off.
+- **Play an object's sound when pointing at it on the shelf** - pointing at a monster on the Objects shelf plays the sound it makes when it sees you; an item plays its pickup sound. It is quiet, and only the last one pointed at plays. This needs SDL2; see [Installing](Installing).
+
+## If you have mapped before
+
+- **Show classic names** - labels use the names of the classic editors: sector, linedef, sidedef, vertex, thing, light level, lower unpegged. Every tooltip still gives WadSmith's own name.
+- **Doom Builder keys** - the Doom Builder key preset: W for the 3D view, E S D F to move in it, V L S T to pick only corners, walls, rooms or objects, Ctrl+D to draw, Shift+D for a door, C to select nothing, Ctrl+F9 to play from here. Every command and its key is in the command palette (Ctrl+K), and the whole list is in [Keyboard Shortcuts](Keyboard-Shortcuts).
+
+## Game folders
+
+WadSmith looks in the usual places for your games by itself. Add a folder here when your games are somewhere else.
+
+- **Add a folder...** - tell WadSmith about a folder that holds your games.
+- **Remove** beside a folder - WadSmith stops looking in it. The games in it are not touched.
+
+## About
+
+Shows the version, a short description, the licence (GNU General Public License, version 3 or later) and a **Project page** button that opens WadSmith's page on GitHub in your browser. Your game files are only ever read.
