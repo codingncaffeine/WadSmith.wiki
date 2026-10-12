@@ -5,7 +5,7 @@ A map is made of rooms (sectors). Each has walls (linedefs) joining corners (ver
 ## Drawing a room
 
 - **Rectangle:** drag. The corners snap to the grid and to other corners.
-- **Any shape:** click corner after corner. Click the first corner again to close the shape, or press Enter to finish. Backspace takes back the last corner and Esc stops.
+- **Any shape:** click corner after corner, then double-click the last corner (or click the first corner again) to close the room. Enter finishes the corners as an open line instead, which splits a room when it runs from wall to wall. Backspace takes back the last corner and Esc stops. The status bar, and the Guide's card while a step is open, say this as you draw.
 - **Round room:** hold Ctrl while you drag. Press [ or ] to use fewer or more sides. Let go of Ctrl for a rectangle again.
 - **Against other rooms:** it shares their walls and never removes any.
 

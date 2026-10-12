@@ -19,6 +19,8 @@ Under **YOUR GAMES** there is one tile for each game WadSmith found. Each tile h
 
 Below the tiles are **Pick a game file...** (point WadSmith at DOOM2.WAD or a ZIP holding it), **Add a folder...** (tell WadSmith where your games are; it looks in the folders beside and above it too, and inside ZIPs) and **Open a project...** (open a WadSmith project folder). Projects you opened before are listed under **RECENT**; point at one to see its folder. With no game found there is a **Get Freedoom** button instead.
 
+Each game's tile also has **Your maps**: the maps you made for that game, newest first, each with **Open**, **Rename**, **Copy** and **Delete**. Delete moves the map into a Deleted folder inside your maps folder; move it out again to bring it back. Maps for a game WadSmith did not find right now are listed under the tiles, under **Your other maps**.
+
 The **Preferences** button at the top right opens [Preferences](Preferences) (Ctrl+,).
 
 ## Your first played map
