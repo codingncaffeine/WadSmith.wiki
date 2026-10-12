@@ -33,7 +33,7 @@ The Guided first map takes you through these steps. You can do the same on any n
 4. **Put a door between them.** Pick **Door** and click the wall the two rooms share.
 5. **Give a wall a new look.** Open **Textures** on the right and drag a picture onto one of your walls, on the plan or in the 3D view.
 6. **Add a monster and a weapon.** Open **Objects** on the right and drag a monster and a weapon onto the floor of a room.
-7. **Add a way out.** Click a wall, then press **Make it the exit switch** in the Inspector. Using it in the game ends the map.
+7. **Add a way out.** Click a wall where you want the way out, then press **Make it the exit switch** in the Inspector. The switch is one picture wide (64), so WadSmith cuts a piece that size out of the wall where you clicked and the rest stays wall. Using the switch in the game ends the map.
 8. **Play it.** Press F9, or **Play** at the top. WadSmith checks the map first and offers to fix anything that would spoil it.
 
 Nothing needs saving: every change is kept as you go, and **Undo** (Ctrl+Z) takes back the last one.

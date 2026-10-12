@@ -48,7 +48,7 @@ Pick **Teleport** (T), click the room to step on, then the spot the player arriv
 
 ## Exits
 
-Click a solid wall and press **Make it the exit switch**. On a wall between two areas the button is **End the map when walked across**. An exit's **Goes to** chooses The next map or The secret map. **Not an exit** removes it.
+Click a solid wall where the switch should go and press **Make it the exit switch**: a piece of the wall as wide as the switch picture (64) becomes the switch, where you clicked, and the rest stays wall (a wall not much wider than the switch becomes the switch whole). On a wall between two areas the button is **End the map when walked across**. An exit's **Goes to** chooses The next map or The secret map. **Not an exit** removes it.
 
 ## Lights
 
