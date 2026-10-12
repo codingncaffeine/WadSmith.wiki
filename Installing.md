@@ -27,8 +27,9 @@ Install GZDoom before you start mapping: WadSmith reads the names of the monster
 
 WadSmith needs the game data of a game to build on. Use your own copy of Doom, Doom II, Heretic, Hexen or Strife, or the free Freedoom.
 
-- WadSmith looks in the usual places for your games by itself. If yours are somewhere else, use **Add a folder...** on the start screen or in [Preferences](Preferences).
-- With no game found, the start screen offers **Get Freedoom**. WadSmith downloads it (about 30 MB), checks it, and keeps it in its own games folder. Freedoom plays like Doom and Doom II.
+- WadSmith looks for your games by itself: in the usual places, where GZDoom's own settings search, and inside ZIP files (a base game inside one is taken out for you). If yours are somewhere else, press **Pick a game file...** and choose the WAD itself (DOOM2.WAD, HERETIC.WAD, or a ZIP holding one), or **Add a folder...** — WadSmith also looks in the folders beside and above the one you pick.
+- When a folder you added holds no base game, the start screen says what it did hold (WADs, archives, map files) and what a base game is.
+- With no game at all, the start screen offers **Get Freedoom**. WadSmith downloads it (about 30 MB), checks it, and keeps it in its own games folder. Freedoom plays like Doom and Doom II.
 
 Your game files are only read, never changed. WadSmith ships no game data.
 

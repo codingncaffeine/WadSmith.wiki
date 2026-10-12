@@ -17,7 +17,7 @@ Under **YOUR GAMES** there is one tile for each game WadSmith found. Each tile h
 - **New map** - one lit room and a player start, ready to play.
 - **Guided first map - 10 minutes** - a new map with seven short steps beside it. It shows when "Invite me to the Guide" is on in Preferences.
 
-Below the tiles are **Add a folder...** (tell WadSmith where your games are) and **Open a project...** (open a WadSmith project folder). Projects you opened before are listed under **RECENT**; point at one to see its folder. With no game found there is a **Get Freedoom** button instead.
+Below the tiles are **Pick a game file...** (point WadSmith at DOOM2.WAD or a ZIP holding it), **Add a folder...** (tell WadSmith where your games are; it looks in the folders beside and above it too, and inside ZIPs) and **Open a project...** (open a WadSmith project folder). Projects you opened before are listed under **RECENT**; point at one to see its folder. With no game found there is a **Get Freedoom** button instead.
 
 The **Preferences** button at the top right opens [Preferences](Preferences) (Ctrl+,).
 

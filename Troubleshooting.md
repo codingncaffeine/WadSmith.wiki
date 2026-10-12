@@ -13,7 +13,7 @@ See [Installing](Installing).
 
 The start screen says "No games found yet" when WadSmith finds no game data.
 
-- Press **Add a folder...** (also in [Preferences](Preferences), under GAME FOLDERS) and choose the folder your games are in.
+- Press **Pick a game file...** and choose the WAD itself (DOOM2.WAD, HERETIC.WAD, or a ZIP holding one), or **Add a folder...** (both also in [Preferences](Preferences), under GAME FOLDERS). WadSmith looks inside ZIPs and in the folders beside and above the one you choose; when it still finds no base game it says what the folder held, which usually shows what went wrong.
 - Or press **Get Freedoom**. WadSmith downloads it, checks it and keeps it in its own games folder, `~/.local/share/wadsmith/games/freedoom`. If the download fails, put `freedoom1.wad` and `freedoom2.wad` in a folder yourself and add that folder.
 
 Adding a folder makes WadSmith look again.

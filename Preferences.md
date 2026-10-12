@@ -25,8 +25,9 @@ These are set by the question on the start screen, and you can change them here 
 
 ## Game folders
 
-WadSmith looks in the usual places for your games by itself. Add a folder here when your games are somewhere else.
+WadSmith looks in the usual places for your games by itself, where GZDoom's own settings search, and inside ZIP files. Pick a game file or add a folder here when your games are somewhere else; the folders beside and above the one you choose are looked in too.
 
+- **Pick a game file...** - point WadSmith at DOOM2.WAD, HERETIC.WAD or a ZIP holding one; its folder is added.
 - **Add a folder...** - tell WadSmith about a folder that holds your games.
 - **Remove** beside a folder - WadSmith stops looking in it. The games in it are not touched.
 
