@@ -32,6 +32,13 @@ WadSmith looks in the usual places for your games by itself, where GZDoom's own 
 - **Add a folder...** - tell WadSmith about a folder that holds your games.
 - **Remove** beside a folder - WadSmith stops looking in it. The games in it are not touched.
 
+## Maps made for you
+
+Where [Make Me a Map](Make-Me-A-Map) puts the maps it makes: the **Made maps** folder inside WadSmith's projects folder until you choose another. Each map is a folder of its own, listed on its game's card with your other maps.
+
+- **Change...** - pick the folder made maps go to. Maps already made stay where they are, and stay on their cards.
+- **Use the default** - put them in the Made maps folder again.
+
 ## About
 
 Shows the version, a short description, the licence (GNU General Public License, version 3 or later) and a **Project page** button that opens WadSmith's page on GitHub in your browser. Your game files are only ever read.
