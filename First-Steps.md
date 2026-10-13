@@ -21,6 +21,8 @@ Below the tiles are **Pick a game file...** (point WadSmith at DOOM2.WAD or a ZI
 
 Each game's tile also has **Your maps**: the maps you made for that game, newest first, each with **Open**, **Rename**, **Copy** and **Delete**. Delete moves the map into a Deleted folder inside your maps folder; move it out again to bring it back. Maps for a game WadSmith did not find right now are listed under the tiles, under **Your other maps**.
 
+A tile also has **Maps found near your games** when WadSmith found map packs for that game in your folders (WADs with maps that are not a base game, loose or inside ZIPs): pick one of their maps to edit it. The pack is never changed; your changes become a project of your own, and the pack is loaded with it in the editor and when you play, so its own textures and things are there.
+
 The **Preferences** button at the top right opens [Preferences](Preferences) (Ctrl+,).
 
 ## Your first played map
