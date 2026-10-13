@@ -12,6 +12,7 @@
 - [The 3D View](The-3D-View)
 - [Playing Your Map](Playing-Your-Map)
 - [Problems, Progression and Balance](Problems-Progression-and-Balance)
+- [Exporting and Classic Ports](Exporting-and-Classic-Ports)
 - [Make Me a Map](Make-Me-A-Map)
 - [Learning Tools](Learning-Tools)
 - [Keyboard Shortcuts](Keyboard-Shortcuts)

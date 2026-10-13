@@ -97,3 +97,20 @@ wadsmith-cli generate --project=GrimKeep --game=heretic --maps=5 --keys=3 --boss
 - `--script` - prints the edit script the map is built from.
 
 Things from your other games are chosen on the page, which can copy them in; the command line uses the base game's own.
+
+### export
+
+Exports a project as one file and prints what each map loses, as Export in the editor does. Exit code 1 when something in the file stops the port with an error (the file is written either way).
+
+```
+wadsmith-cli export MyProject --for=boom --out=MyMap.wad
+wadsmith-cli export MyProject --for=gzdoom --out=MyMap.pk3
+```
+
+- `--for=gzdoom|vanilla|limit-removing|boom|mbf21` - what the file plays in.
+- `--games=FOLDER` - where your games are, for the picture checks and carrying (the usual folders are searched too).
+- `--verbose` - lists which walls, rooms and objects each line is about.
+
+### play --port
+
+`wadsmith-cli play PROJECT --print --data=FOLDER --port=crispy-doom` prints the command **Play in** runs for a classic port, after exporting the map for it into the data folder.

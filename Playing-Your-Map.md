@@ -1,6 +1,6 @@
 # Playing Your Map
 
-Press F9, or the **Play** button at the top, to play the map in GZDoom. This needs GZDoom installed; see [Installing](Installing).
+Press F9, or the **Play** button at the top, to play the map in GZDoom, or in a classic port chosen under the arrow's **Play in**. This needs GZDoom installed; see [Installing](Installing).
 
 ## Difficulty
 
@@ -20,6 +20,10 @@ The arrow beside **Play** lists the five difficulties in the game's own words. T
 The first time a map comes back from the game without an error, a small card says what you made. **Carry on** closes it; **Celebrate your firsts** in [Preferences](Preferences) turns it off.
 
 The pre-flight check stops only for errors. Warnings are in the Problems list but do not stop Play. See [Problems, Progression and Balance](Problems-Progression-and-Balance).
+
+## Play in a classic port
+
+**Play in**, in the arrow's menu, chooses GZDoom or a classic port installed for the map's game (Chocolate, Crispy, dsda-doom, Woof, Nugget Doom). A port plays the map exported for it; see [Exporting and Classic Ports](Exporting-and-Classic-Ports).
 
 ## Play from here
 
