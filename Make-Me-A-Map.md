@@ -8,7 +8,7 @@ The left side holds your choices; the right side draws the map from above as you
 
 ### Use things from
 
-A row for each of your games that WadSmith found: your base game first, then one game of each other kind (Doom II, Heretic, Hexen, Strife). Each row has four boxes:
+A row for each of your games that WadSmith found: your base game first, then one game of each other kind (Doom II, Heretic, Hexen, Strife), and Duke Nukem 3D and Quake when you have them, which lend their textures (their enemies come later). Each row has up to four boxes:
 
 - **Textures** - rooms may look like that game's: its walls, floors and ceilings.
 - **Monsters** - its monsters may be in the map.
