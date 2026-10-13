@@ -1,5 +1,15 @@
 # Projects and Files
 
+## What a project plays in
+
+Each game card on the start screen has **Plays in**, and Map settings (click outside the map so nothing is selected) has the same row:
+
+- **GZDoom** - everything WadSmith can make; the map is kept in GZDoom's own format (UDMF). The default.
+- **Vanilla Doom (Chocolate Doom)** - the 1993 engine's format and limits, as Chocolate Doom and the DOS game play it.
+- **Limit-removing (Crispy Doom)** - the same format without the engine's limits, as Crispy Doom plays it.
+
+With a classic target the project keeps its map in the classic format, written back from the editor through GZDoom's own table of what each classic line type means; the editor is the same either way. Problems lists anything on the map that has no classic type (an action only GZDoom has), so nothing is dropped in silence. GZDoom plays the classic file as it is; the node builder the classic ports need, their limits as checks and playing in the port itself are still to come.
+
 ## What a project is
 
 Each map you make lives in a project: a plain folder. GZDoom can play the folder as it is; nothing in it is in a format only WadSmith reads. WadSmith writes every file to a temporary file first and then swaps it in, so a crash never leaves a half-written map.
