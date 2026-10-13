@@ -44,3 +44,7 @@ Select two or more objects and the Inspector offers **ARRANGE THE OBJECTS**:
 Each object has **Appears on Easy** (the two easiest difficulties), **Appears on Normal** and **Appears on Hard** (the two hardest). Switch one off to keep the object off that setting. **Deaf** makes a monster wait until it sees the player instead of coming when it hears shots. **Height above floor** is for things that float or hang.
 
 The Guide chapter "Monsters, items and difficulty" practises this; see [Learning Tools](Learning-Tools).
+
+## The whole wall, or just a section
+
+A texture dropped on a wall covers the **whole straight wall**, including the pieces a door, a window or a switch cut it into (a switch keeps its own picture). Hold **Shift** as you let go and it covers just **a section as wide as the picture**, where you dropped it: good for a sign, a panel or a light set into a long wall. While you drag, the plan outlines what will change and the hint at the bottom says which.
