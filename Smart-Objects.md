@@ -13,6 +13,7 @@ Inspector settings:
 - **Locked with** - the key the player needs (Doom family maps). The card or the skull of that colour both work.
 - **Monsters open it too**, **Starts open**.
 - **Looks like** - a strip of the game's own door pictures; right-clicking the door on the plan offers the same. The doorway takes the picture's height: the wall shows above a short door, and a tall one fills the doorway.
+- **Locking it** - drag a key from the Objects shelf onto the door, right-click the door and pick **Lock with the red key**, or choose under **Locked with**. The key itself then goes somewhere the player reaches first (**Place the red key...** under the door's settings puts it where you click next).
 - **Opens to** and **Opened from** - what the door does, shown for information.
 
 When the map has no key of that colour yet, **Place the ... key** puts one where the player reaches it first; otherwise **Select its key** finds it.
