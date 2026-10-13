@@ -20,7 +20,7 @@ At the top left of the plan, one tool at a time:
 | --- | --- |
 | Select | Click a room, a wall, a corner or a thing to see it in the Inspector. Shift adds or removes. |
 | Room | Drag to draw a room. |
-| Door | Click the wall between two rooms. |
+| Door | Click the dashed line where two rooms meet: a door in a doorway, with wall either side of it on a wide opening; drag along the opening for a door of a chosen width. |
 | Window | Drag along a wall, or click it. |
 | Teleport | Click a room to step on, then the arrival spot. |
 | Light | Click in a room. |

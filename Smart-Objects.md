@@ -4,7 +4,7 @@ Doors, lifts, stairs, windows, switches, secrets, teleporters, exits, lights, pl
 
 ## Doors
 
-Pick **Door** (D) and click the wall between two rooms. It becomes a door that opens when the player uses it, with the game's door and track textures. For a classic doorway, draw a short corridor between the rooms first.
+Pick **Door** (D) and click the dashed line where two rooms meet. A door is built into that opening, in a doorway as tall as the door's picture (a short frame either side with the wall above it), and with wall either side of the door when the opening is wider than a door; drag along the opening for a door of the width you want. It opens when the player uses it, with the game's door and track textures. For a classic doorway, draw a short corridor between the rooms first and click its end.
 
 Inspector settings:
 
