@@ -62,6 +62,7 @@ Every command with a shortcut is listed here, taken from the command palette (Ct
 | Command | WadSmith keys | Doom Builder keys |
 | --- | --- | --- |
 | Problems |  | `F4` |
+| Find and replace | `Ctrl+F` | `Ctrl+F` |
 
 ## Play
 

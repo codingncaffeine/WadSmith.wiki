@@ -57,6 +57,7 @@ A solid wall's picture pasted onto an opening goes on its upper and lower parts,
 Select a room, or several things, and the Inspector shows **MOVE AND SHAPE**:
 
 - **Move east by** and **Move north by** - a negative number goes west or south.
+- **Slant across** and **Slant up**, in degrees - lean it round its middle. Every area keeps its size.
 - **Snap to the grid** - a corner whose grid point another corner holds stays where it is. No wall is folded or turned round.
 - **Line the corners up evenly** - spreads them between the two furthest apart.
 - **Space the corners round a circle** - a room becomes round.
@@ -64,6 +65,22 @@ Select a room, or several things, and the Inspector shows **MOVE AND SHAPE**:
 Ctrl+K has **Snap the selection to the grid**, **Line the corners up evenly** and **Space the corners round a circle**.
 
 A wall's Inspector has **Split it in half**. A room's has **Swap the floor and ceiling pictures**, with how each is shifted, turned and lit.
+
+## Find and replace
+
+Press **Ctrl+F**, or pick the **Find** tab beside Inspector, Textures, Objects and Versions.
+
+1. Choose what to look for: **Wall pictures**, **Floor and ceiling pictures**, **Objects**, **Wall actions**, **Room effects** or **Tags**.
+2. Type a name, a few letters of one, or a number. For pictures, `*` stands for any letters and `?` for one, so `STARTAN*` finds every picture that starts so.
+3. For objects, tick **Easy**, **Normal** and **Hard** to find only those on those difficulties.
+
+The list fills as you type, and again after every change to the map. **Only in the selection** looks only at what is selected. Each find has **Show**, and **Select them all** selects every one.
+
+Type what goes in its place and press **Replace all**. Only the parts that matched change: a face's matching parts, a room's matching floor or ceiling. A new tag goes on the rooms and on the switches that work on them, so they still work. It is one step: Ctrl+Z takes it all back. WadSmith says no to a picture your game does not have, or a name that could mean more than one object.
+
+## Sound zones
+
+Ctrl+K **Show sound zones** colours the rooms that hear each other's shots. Rooms joined across open walls share a colour. A wall marked **Blocks sound** in its Inspector, or a shut door, splits them. A shot carries across one wall that blocks sound into the next zone, but never across two.
 
 ## Pictures in the 3D view
 
