@@ -35,6 +35,7 @@ The **Problems** button in the status bar shows "No problems" or the count. Clic
 - A wall's action works on a tag no area has.
 - A door's side wall slides up with the door. The fix is **Anchor them**.
 - Objects are on no difficulty, so they never appear. The fix is **Put them on every difficulty**.
+- A switch shows none of the game's switch pictures, so nothing changes on the wall when the player uses it. A door's or lift's own edge is not counted as a switch.
 - For a map that plays in vanilla Doom, there are fewer than four deathmatch starts.
 - For a map that plays in vanilla Doom, see-through middle pictures are made of overlapping patches, which vanilla Doom smears (the Medusa effect). The fix is **Take the middle pictures off**.
 - Solid walls show more of their picture than it has, or see-through parts of it (tutti-frutti).
