@@ -12,6 +12,7 @@ Inspector settings:
 - **After opening** - Closes again, or Stays open.
 - **Locked with** - the key the player needs (Doom family maps). The card or the skull of that colour both work.
 - **Monsters open it too**, **Starts open**.
+- **Looks like** - a strip of the game's own door pictures; right-clicking the door on the plan offers the same. The doorway takes the picture's height: the wall shows above a short door, and a tall one fills the doorway.
 - **Opens to** and **Opened from** - what the door does, shown for information.
 
 When the map has no key of that colour yet, **Place the ... key** puts one where the player reaches it first; otherwise **Select its key** finds it.
@@ -48,7 +49,7 @@ Pick **Teleport** (T), click the room to step on, then the spot the player arriv
 
 ## Exits
 
-Click a solid wall where the switch should go and press **Make it the exit switch**: a piece of the wall as wide as the switch picture (64) becomes the switch, where you clicked, and the rest stays wall (a wall not much wider than the switch becomes the switch whole). On a wall between two areas the button is **End the map when walked across**. An exit's **Goes to** chooses The next map or The secret map. **Not an exit** removes it.
+Click a solid wall where the switch should go and press **Make it the exit switch**: the switch picture is set into the wall where you clicked, as wide and as tall as the picture, in an alcove with the wall above it when the room is taller; the rest stays wall. On a wall between two areas the button is **End the map when walked across**. An exit's **Goes to** chooses The next map or The secret map. **Not an exit** removes it.
 
 ## Lights
 
