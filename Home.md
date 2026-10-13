@@ -21,11 +21,12 @@ WadSmith is for people who have played these games but never made a map. Menus a
 9. [The 3D View](The-3D-View) - looking, walking and editing in 3D
 10. [Playing Your Map](Playing-Your-Map) - Play, the pre-flight check, map settings
 11. [Problems, Progression and Balance](Problems-Progression-and-Balance) - what WadSmith checks for you
-12. [Learning Tools](Learning-Tools) - the Guide, What is this?, the tour, the command palette
-13. [Keyboard Shortcuts](Keyboard-Shortcuts) - every key, in WadSmith and Doom Builder presets
-14. [Preferences](Preferences) - every option
-15. [Projects and Files](Projects-and-Files) - project folders, versions, where things are kept
-16. [Command Line](Command-Line) - `wadsmith` options and the `wadsmith-cli` tool
-17. [Troubleshooting](Troubleshooting) - when something does not work
+12. [Make Me a Map](Make-Me-A-Map) - whole maps built for you, to change like any other
+13. [Learning Tools](Learning-Tools) - the Guide, What is this?, the tour, the command palette
+14. [Keyboard Shortcuts](Keyboard-Shortcuts) - every key, in WadSmith and Doom Builder presets
+15. [Preferences](Preferences) - every option
+16. [Projects and Files](Projects-and-Files) - project folders, versions, where things are kept
+17. [Command Line](Command-Line) - `wadsmith` options and the `wadsmith-cli` tool
+18. [Troubleshooting](Troubleshooting) - when something does not work
 
 WadSmith is free software under the GNU General Public License, version 3 or later.
