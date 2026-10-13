@@ -48,3 +48,7 @@ The Guide chapter "Monsters, items and difficulty" practises this; see [Learning
 ## The whole wall, or just a section
 
 A texture dropped on a wall covers the **whole straight wall**, including the pieces a door, a window or a switch cut it into (a switch keeps its own picture). Hold **Shift** as you let go and it covers just **a section as wide as the picture**, where you dropped it: good for a sign, a panel or a light set into a long wall. While you drag, the plan outlines what will change and the hint at the bottom says which.
+
+## Things from your other games
+
+Above each shelf, the game chooser picks whose things it shows: this map's own game, or any other game WadSmith found on your computer. Textures and floors from another game are copied into your project when you use them, in their own colours. Decorations and pickups from Heretic, Hexen and Strife drag onto the map like your game's own: their pictures and sounds are copied into the project the first time, and GZDoom plays them as they behave in their own game. A map with things from other games plays in GZDoom only.
