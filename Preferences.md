@@ -5,6 +5,7 @@ Open Preferences with the **Preferences** button on the start screen or in the e
 ## Display
 
 - **Larger text and controls** - makes everything a quarter bigger. It is easier to read on a small or far-away screen, such as a handheld or a TV.
+- **Show each game's cover picture** - the start screen fetches each game's cover from its Wikipedia article, once, and keeps it in WadSmith's cache; until it arrives, and when the article has none, the game's own title screen is shown. Off, nothing is fetched.
 - **Use the desktop's own title bar** - your desktop draws the window's title bar and buttons instead of WadSmith. It takes effect the next time WadSmith starts.
 
 ## Teaching
