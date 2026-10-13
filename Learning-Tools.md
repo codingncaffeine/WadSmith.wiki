@@ -19,7 +19,7 @@ The **Guide** button in the status bar lists short hands-on chapters on your own
 | Map settings and music | Name your map and choose what plays |
 | For veterans: classic names and keys | The names and keys of the classic editors |
 
-The first map is also on every game tile of the start screen. **Invite me to the Guide** in Preferences controls that button; the Guide button and Ctrl+K open every chapter either way.
+The first map is also a tile on the start screen. **Invite me to the Guide** in Preferences controls that button; the Guide button and Ctrl+K open every chapter either way.
 
 ## What is this?
 

@@ -11,17 +11,22 @@ The first time you open WadSmith it asks one question: **Have you made Doom maps
 
 The answer only sets how much WadSmith teaches. The editor is the same either way, and Preferences, under Teaching, changes any of it later.
 
-Under **YOUR GAMES** there is one tile for each game WadSmith found. Each tile has:
+Under **YOUR GAMES** on the left is a list of the games WadSmith found, each with a small picture and how many of your maps are for it. Click one to choose it; the start screen opens on that game again next time.
 
-- **Remix a map** - a list of that game's own maps. Pick one to start from it. Your game files are never changed; your changes become a project of your own.
+The chosen game is shown on the right with its picture. Under **Start a map** are four tiles:
+
+- **Make me a map** (orange) - WadSmith builds a whole map for that game from your choices. See [Make Me a Map](Make-Me-A-Map). It is greyed out, with "Not for ... yet", on a game it cannot make maps for.
 - **New map** - one lit room and a player start, ready to play.
-- **Guided first map - 10 minutes** - a new map with seven short steps beside it. It shows when "Invite me to the Guide" is on in Preferences.
+- **Remix a map** - a list of that game's own maps. Pick one to start from it. Your game files are never changed; your changes become a project of your own.
+- **Guided first map** - a new map with seven short steps beside it, about ten minutes. It shows when "Invite me to the Guide" is on in Preferences.
 
-Below the tiles are **Pick a game file...** (point WadSmith at DOOM2.WAD or a ZIP holding it), **Add a folder...** (tell WadSmith where your games are; it looks in the folders beside and above it too, and inside ZIPs) and **Open a project...** (open a WadSmith project folder). Projects you opened before are listed under **RECENT**; point at one to see its folder. With no game found there is a **Get Freedoom** button instead.
+**Plays in**, beside the heading, sets what a map started there plays in (see [Projects and Files](Projects-and-Files)).
 
-Each game's tile also has **Your maps**: the maps you made for that game, newest first, each with **Open**, **Rename**, **Copy** and **Delete**. Delete moves the map into a Deleted folder inside your maps folder; move it out again to bring it back. Maps for a game WadSmith did not find right now are listed under the tiles, under **Your other maps**.
+Below the tiles is **Your maps**: the maps you made for that game, newest first, each with **Open**, **Rename**, **Copy** and **Delete**. Delete moves the map into a Deleted folder inside your maps folder; move it out again to bring it back. Maps for a game WadSmith did not find right now are behind **Maps for other games** at the foot of the list of games.
 
-A tile also has **Maps found near your games** when WadSmith found map packs for that game in your folders (WADs with maps that are not a base game, loose or inside ZIPs): pick one of their maps to edit it. The pack is never changed; your changes become a project of your own, and the pack is loaded with it in the editor and when you play, so its own textures and things are there.
+**Maps found near your games** follows when WadSmith found map packs for that game in your folders (WADs with maps that are not a base game, loose or inside ZIPs). Type in the search box to shorten the list, and click a map to edit it. The pack is never changed; your changes become a project of your own, and the pack is loaded with it in the editor and when you play, so its own textures and things are there.
+
+The bar at the top has **Add games** (**Pick a game file...** to point WadSmith at DOOM2.WAD or a ZIP holding it, **Add a folder...** to tell it where your games are; it looks in the folders beside and above it too, and inside ZIPs) and **Open a project...** (open a WadSmith project folder). With no game found, the right side offers these and a **Get Freedoom** button instead.
 
 The **Preferences** button at the top right opens [Preferences](Preferences) (Ctrl+,).
 
@@ -29,7 +34,7 @@ The **Preferences** button at the top right opens [Preferences](Preferences) (Ct
 
 The Guided first map takes you through these steps. You can do the same on any new map.
 
-1. **Pick a game tile** and choose **Guided first map** (or **New map**).
+1. **Pick a game** in the list and choose **Guided first map** (or **New map**).
 2. **Draw a room.** Pick **Room** at the top left of the plan and drag a rectangle against the room you have. Drawn against it, the two rooms share a wall.
 3. **See it in 3D.** Press Tab to fill the window with the 3D view and drag to turn around. Press Tab again to come back.
 4. **Put a door between them.** Pick **Door** and click the wall the two rooms share.

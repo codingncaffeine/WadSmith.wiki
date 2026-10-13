@@ -14,7 +14,7 @@ These are set by the question on the start screen, and you can change them here 
 
 - **Show tips in the status bar** - a short tip at the bottom of the editor about the next thing worth trying. Each one stops once you have done what it teaches.
 - **Show the tips again** - starts the tips again from the first one.
-- **Invite me to the Guide** - controls the **Guided first map** button on each game of the start screen. The **Guide** button and Ctrl+K open every chapter either way.
+- **Invite me to the Guide** - controls the **Guided first map** tile on the start screen. The **Guide** button and Ctrl+K open every chapter either way.
 - **Tooltips** - how much a tooltip says: **Full**, **Brief: the first sentence**, or **Off**. Nothing else changes.
 - **Celebrate your firsts** - a small card the first time your map comes back from the game. Nothing else changes when it is off.
 - **Play an object's sound when pointing at it on the shelf** - pointing at a monster on the Objects shelf plays the sound it makes when it sees you; an item plays its pickup sound. It is quiet, and only the last one pointed at plays. This needs SDL2; see [Installing](Installing).
@@ -34,9 +34,9 @@ WadSmith looks in the usual places for your games by itself, where GZDoom's own 
 
 ## Maps made for you
 
-Where [Make Me a Map](Make-Me-A-Map) puts the maps it makes: the **Made maps** folder inside WadSmith's projects folder until you choose another. Each map is a folder of its own, listed on its game's card with your other maps.
+Where [Make Me a Map](Make-Me-A-Map) puts the maps it makes: the **Made maps** folder inside WadSmith's projects folder until you choose another. Each map is a folder of its own, listed under **Your maps** for its game with your other maps.
 
-- **Change...** - pick the folder made maps go to. Maps already made stay where they are, and stay on their cards.
+- **Change...** - pick the folder made maps go to. Maps already made stay where they are, and stay listed.
 - **Use the default** - put them in the Made maps folder again.
 
 ## About

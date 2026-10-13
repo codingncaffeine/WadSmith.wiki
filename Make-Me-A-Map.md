@@ -1,6 +1,6 @@
 # Make Me a Map
 
-**Make me a map...** on a game's card builds a whole map for that game while you watch: rooms and corridors, doors, locked doors with their keys, stairs, lifts, secrets, teleporters, monsters for every difficulty, bosses, weapons, ammunition and health. It opens as an ordinary map you can change like any other: every door, lift and secret in it is the same object the editor's own tools make.
+**Make me a map**, the orange tile on the start screen when a game is chosen, builds a whole map for that game while you watch: rooms and corridors, doors, locked doors with their keys, stairs, lifts, secrets, teleporters, monsters for every difficulty, bosses, weapons, ammunition and health. It opens as an ordinary map you can change like any other: every door, lift and secret in it is the same object the editor's own tools make.
 
 ## The page
 
@@ -53,7 +53,7 @@ Two words the map is made from, and named after. The same words and choices make
 - **Make it** - makes the map as a project of its own, named after the seed, and opens it in the editor.
 - **Make it and play** - the same, then plays it in GZDoom straight away.
 
-Made maps go in the **Made maps** folder inside WadSmith's projects folder, or the folder chosen under **Maps made for you** in [Preferences](Preferences) (also **Change...** at the foot of the page). They are listed on their game's card with your other maps. A made map plays in GZDoom, even when the card is set to a classic port.
+Made maps go in the **Made maps** folder inside WadSmith's projects folder, or the folder chosen under **Maps made for you** in [Preferences](Preferences) (also **Change...** at the foot of the page). They are listed under **Your maps** for their game with your other maps. A made map plays in GZDoom, even when **Plays in** is set to a classic port.
 
 The page remembers your last choices, with a new seed each time. With a made map open, **Make another like it** in the command palette (Ctrl+K) opens the page with that map's choices. An episode opens on its first map; the map's name in the top bar becomes a button that lists the others.
 
