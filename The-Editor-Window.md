@@ -6,7 +6,7 @@ The editor has a top bar, the plan and 3D view in the middle, a side panel on th
 
 - **< Start** - back to the start screen. Your changes are already kept.
 - The project name and the map name.
-- **Floors**, **Ceilings**, **Heights**, **Lines** - how the plan is drawn. Floors and Ceilings show the textures. Heights colours every room by floor height, blue for low and red for high, so steps and pits stand out. Lines shows only the walls, in the colours of the game's automap.
+- **Floors**, **Ceilings**, **Heights**, **Brightness**, **Lines** - how the plan is drawn. Floors and Ceilings show the textures. Heights colours every room by floor height, blue for low and red for high, so steps and pits stand out. Brightness paints every room in a grey as bright as its light, black for the darkest and white for the brightest. Lines shows only the walls, in the colours of the game's automap.
 - **Play** with an arrow beside it - plays the map in GZDoom. The arrow offers **Play from here** and the difficulty. See [Playing Your Map](Playing-Your-Map).
 - **Player** - shows the player's size at the pointer: green where the player fits, red where not, with red marks where the player cannot pass.
 - **2D**, **Split**, **3D** - the layout (below).
@@ -58,4 +58,14 @@ See [Things, Textures and Shelves](Things-Textures-and-Shelves) and [Projects an
 - **Problems** - shows "No problems" or the count; click to open the list. See [Problems, Progression and Balance](Problems-Progression-and-Balance).
 - At the far right, "All changes kept" or "Keeping your changes...".
 
-Ctrl+K opens the command palette from anywhere.
+Ctrl+K opens the command palette from anywhere. In a project of several maps, **Next map** and **Previous map** in the palette go through the maps.
+
+## Inspector rows
+
+Select a room, a wall or an object and the Inspector lists its settings. A few of them:
+
+- **Effect** (a room) is chosen from a list: None, Light flickers, Light flickers like fire, Light glows up and down, Light blinks fast, Light blinks slowly, the two "in step with others" blinks, Hurts a little (nukage), Hurts (slime), Hurts a lot (super slime), Hurts a lot and blinks, Hurts lava, Hurts more lava, Hurts and pushes east (lava), Hurts and ends the map when health runs low, Kills at once, Heals, Slippery (ice), Its door closes after 30 seconds, Its door opens after 5 minutes, and Lightning flashes (outdoors).
+- An object has **In single player**, **In co-op** and **In deathmatch**. For GZDoom maps it also has **Friendly**, **Asleep until woken** and **Id**.
+- A wall has **Shown on the map from the start** and **Blocks sound**. A monster hears through one such wall but not two. For GZDoom maps a wall also has **Blocks players**.
+
+For picking many things at once and copying settings between them, see [Selecting and Shaping](Selecting-and-Shaping).

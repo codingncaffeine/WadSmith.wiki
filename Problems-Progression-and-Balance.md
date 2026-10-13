@@ -34,6 +34,10 @@ The **Problems** button in the status bar shows "No problems" or the count. Clic
 - A way through is too narrow for the player (32 across, more on a slant), or an opening between rooms is too low. The fix for low openings is **Raise the ceilings**. The plan marks them in red.
 - A wall's action works on a tag no area has.
 - A door's side wall slides up with the door. The fix is **Anchor them**.
+- Objects are on no difficulty, so they never appear. The fix is **Put them on every difficulty**.
+- For a map that plays in vanilla Doom, there are fewer than four deathmatch starts.
+- For a map that plays in vanilla Doom, see-through middle pictures are made of overlapping patches, which vanilla Doom smears (the Medusa effect). The fix is **Take the middle pictures off**.
+- Solid walls show more of their picture than it has, or see-through parts of it (tutti-frutti).
 
 The key checks apply to maps that use Doom's keys.
 

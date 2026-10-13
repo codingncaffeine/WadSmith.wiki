@@ -36,6 +36,11 @@ Every command with a shortcut is listed here, taken from the command palette (Ct
 | Mirror the selection left–right | `Shift+H` | `Shift+H` |
 | Mirror the selection top–bottom | `Shift+V` | `Shift+V` |
 | Select nothing | `Esc` | `C` |
+| Select everything | `Ctrl+A` | `Ctrl+A` |
+| Invert the selection | `Ctrl+I` | `Ctrl+I` |
+| Bring back the last selection | `Ctrl+L` | `Ctrl+L` |
+| Copy properties | `Ctrl+Shift+C` | `Ctrl+Shift+C` |
+| Paste properties | `Ctrl+Shift+V` | `Ctrl+Shift+V` |
 
 ## View
 
@@ -45,6 +50,10 @@ Every command with a shortcut is listed here, taken from the command palette (Ct
 | Show the player's size | `G` |  |
 | Show the whole map | `Home` | `Home` |
 | The game's view | `G in 3D` | `G in 3D` |
+| Put the 3D camera here | `'` | `'` |
+| Show the selection | `Shift+Home` | `Shift+Home` |
+| Finer grid | `[` | `[` |
+| Coarser grid | `]` | `]` |
 | Command palette | `Ctrl+K` or `Ctrl+Shift+P` | `Ctrl+K` or `Ctrl+Shift+P` |
 | What is this? | `Shift+F1` | `Shift+F1` |
 
@@ -101,6 +110,8 @@ These are not commands in the palette.
 | Move a floor or ceiling | `Ctrl` and scroll over it (8 at a time, `Shift` for 1); `Ctrl` and drag follows the pointer |
 | Slide a wall's texture | `Ctrl` and drag it; `Ctrl` and an arrow key nudges it by 8 (`Shift` for 1) |
 | Line up the textures along a wall | `Ctrl+A` over a face |
+| Pick up a surface's picture | `Ctrl+C` over a wall, floor or ceiling |
+| Put the picture on a surface | `Ctrl+V` over a wall, floor or ceiling (with nothing under the pointer, these copy and paste the selection) |
 
 ### Elsewhere
 
