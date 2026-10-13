@@ -79,3 +79,21 @@ Writes the feature tour as a new project folder for a game: a room for each feat
 ```
 wadsmith-cli tour TourFolder --game=doom2
 ```
+
+### generate
+
+Makes a map with [Make Me a Map](Make-Me-A-Map)'s generator, checks it (its shapes, Problems, and that the exit can be reached with every key before its door), and writes it as a WAD or as a WadSmith project. The same seed and choices make the same map on any computer.
+
+```
+wadsmith-cli generate --out=GrimKeep.wad --game=doom2 --seed=grim-keep --size=large --style=castle
+wadsmith-cli generate --project=GrimKeep --game=heretic --maps=5 --keys=3 --bosses=2
+```
+
+- `--game=ID` - the base game's short name (default `doom2`).
+- `--seed=WORDS` - the two words the map is made from.
+- `--size=small|medium|large|huge`, `--style=base|caves|castle|mixed`, `--outdoors=none|some|lots`.
+- `--challenge=0..1`, `--keys=0..3`, `--bosses=0..3`, `--maps=1..8` (an episode).
+- `--without=secrets,stairs,lifts,teleporters,dark,ambushes,decorations,traps,hazards` - leaves those out.
+- `--script` - prints the edit script the map is built from.
+
+Things from your other games are chosen on the page, which can copy them in; the command line uses the base game's own.
