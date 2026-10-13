@@ -52,3 +52,5 @@ A texture dropped on a wall covers the **whole straight wall**, including the pi
 ## Things from your other games
 
 Above each shelf, the game chooser picks whose things it shows: this map's own game, or any other game WadSmith found on your computer. Textures and floors from another game are copied into your project when you use them, in their own colours. Decorations and pickups from Heretic, Hexen and Strife drag onto the map like your game's own: their pictures and sounds are copied into the project the first time, and GZDoom plays them as they behave in their own game. A map with things from other games plays in GZDoom only.
+
+Duke Nukem 3D counts as one of your games when WadSmith finds its DUKE3D.GRP (put its folder among your game folders): its art shows under the chooser as tiles named DK and their number, and a tile you use is copied into your project.
