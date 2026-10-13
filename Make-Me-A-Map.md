@@ -2,6 +2,19 @@
 
 **Make me a map**, the orange tile on the start screen when a game is chosen, builds a whole map for that game while you watch: rooms and corridors, doors, locked doors with their keys, stairs, lifts, secrets, teleporters, monsters for every difficulty, bosses, weapons, ammunition and health. It opens as an ordinary map you can change like any other: every door, lift and secret in it is the same object the editor's own tools make.
 
+## What every map has
+
+WadSmith measured 316 maps from ten of the most acclaimed community map sets and made sure every made map has what they have in common, whatever its seed, size and style:
+
+- **Ways round.** Rooms join up in loops, so the map folds back on itself instead of running off in a line, and a door from a later part of the map leads back into an earlier one: it opens only from the far side, a shortcut once you get there.
+- **Windows.** A nook off one room ends in a window into the next, so you see where you are going before you get there.
+- **Height.** Balconies along the walls of big rooms, with stairs up to them and monsters on them shooting down; drops from a higher room back into a lower one; columns to fight round.
+- **Traps.** Stepping up to a key on its dais opens monster closets around you; more closets open as you walk into rooms, and many monsters wait silently.
+- **Hazards that mean something.** Nukage, lava and water run as channels along walls, as rivers across a hall with a bridge where you cross, or flood a hall round dry walkways, sometimes with an island holding armour or a medikit; never a stray square in the middle of a floor.
+- **Light from somewhere.** Your game's own lamps and torches stand in brighter patches of floor under a light panel; torches flicker like fire, hurting floors glow, the odd lamp blinks.
+- **Power-ups where they help.** A berserk early on, a backpack about halfway, a megasphere in a secret, a radiation suit by the nukage, invulnerability before a boss fight; ammunition and health tighter than before, the Challenge slider setting how tight.
+- **Rooms of every size and shape.** Great halls and small chambers, some halls with bevelled corners, walls that change look every few rooms, trim on balconies, columns and window frames.
+
 ## The page
 
 The left side holds your choices; the right side draws the map from above as you choose, with what it holds and what the editor's checks say about it underneath. Nothing is made until you press **Make it**.
@@ -21,7 +34,7 @@ Another game's things are copied into the map's folder when the map uses them; t
 
 - **Maps** - one map, or an episode of 3, 5 or 8 maps in a row, each harder than the last, with the bosses in the last (and one halfway through an episode of five or more). The last map of an episode ends the game.
 - **Size** - Small, Medium, Large or Huge: 8 to 40 rooms.
-- **Style** - **Base**: rooms with square corners, as in a tech base. **Caves**: rough rooms with their corners cut, low and dim. **Castle**: big tall halls with rows of pillars. **Mixed**: each part of the map, between locked doors, in a style of its own.
+- **Style** - **Base**: tech-base rooms, some halls with bevelled corners. **Caves**: rough rooms with their corners cut, low and lit by torches. **Castle**: big tall halls with rows of pillars and torches. **Mixed**: each part of the map, between locked doors, in a style of its own.
 - **Open to the sky** - None, Some or Lots of the rooms have the sky for a ceiling.
 
 ### Challenge
@@ -38,11 +51,11 @@ One slider from Gentle to Brutal, named in your game's own difficulty names. It 
 - **Secrets** - small hidden rooms off the way, each behind a door that looks like the wall beside it, with something worth finding.
 - **Stairs** and **Lifts** - rooms at different heights, joined by stairs or a lift.
 - **Teleporters** - a pad at a dead end that sends you back to where that part of the map begins.
-- **Dark places** - some rooms dim, with a light glowing in them.
+- **Dark places** - some rooms dim, a light glowing or flickering in them.
 - **Ambushes** - in some rooms the monsters wait silently until they see you.
-- **Traps** - monster closets beside a room whose doors open behind you as you walk in.
-- **Water and lava** - pools sunk in some rooms' floors: water, and your game's own hurting floors, such as nukage and lava.
-- **Decorations** - lamps, columns and barrels in the corners, trees under the sky.
+- **Traps** - monster closets beside a room whose doors open behind you as you walk in, or round you as you step up to a key.
+- **Water and lava** - channels along walls, rivers with a bridge, and flooded halls with walkways: water, and your game's own hurting floors, such as nukage and lava.
+- **Decorations** - your game's lamps and torches lighting the rooms, columns and barrels in the corners, trees under the sky.
 
 ### Seed
 
