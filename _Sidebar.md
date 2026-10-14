@@ -8,6 +8,7 @@
 - [Selecting and Shaping](Selecting-and-Shaping)
 - [Smart Objects](Smart-Objects)
 - [Things, Textures and Shelves](Things-Textures-and-Shelves)
+- [Free Community Assets](Free-Community-Assets)
 - [Models, Pictures and Skies](Models-Pictures-and-Skies)
 - [The 3D View](The-3D-View)
 - [Playing Your Map](Playing-Your-Map)

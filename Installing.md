@@ -1,6 +1,6 @@
 # Installing
 
-WadSmith runs on Linux, under both X11 and Wayland. You need WadSmith itself, GZDoom to play maps, and a game to make maps for.
+WadSmith runs on Linux, under both X11 and Wayland, and on Windows 10 and 11 (64-bit). You need WadSmith itself, GZDoom to play maps, and a game to make maps for.
 
 ## Install WadSmith
 
@@ -12,6 +12,7 @@ WadSmith runs on Linux, under both X11 and Wayland. You need WadSmith itself, GZ
   ```
 
 - **Any Linux:** download the tarball from the latest release, unpack it anywhere, and run `./wadsmith` from the unpacked folder.
+- **Windows:** download the `win-x64` zip from the latest release, unpack it anywhere, and run `wadsmith.exe`. Everything it needs is inside, sound on the shelf included. On Windows, WadSmith keeps its settings under AppData and your projects in Documents\WadSmith.
 
 Start it with `wadsmith` or from `WadSmith` in your applications menu (the `.deb` and the AUR package add both). The tarball is started with `./wadsmith`. The command-line tool `wadsmith-cli` is installed beside it (`./wadsmith-cli` in the tarball); see [Command Line](Command-Line).
 
