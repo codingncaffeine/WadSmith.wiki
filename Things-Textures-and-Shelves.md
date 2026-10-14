@@ -41,7 +41,7 @@ Select two or more objects and the Inspector offers **ARRANGE THE OBJECTS**:
 
 ## Difficulty flags
 
-Each object has **Appears on Easy** (the two easiest difficulties), **Appears on Normal** and **Appears on Hard** (the two hardest). Switch one off to keep the object off that setting. **Deaf** makes a monster wait until it sees the player instead of coming when it hears shots. **Height above floor** is for things that float or hang.
+Each object has **Appears on Easy** (the two easiest difficulties), **Appears on Normal** and **Appears on Hard** (the two hardest). Switch one off to keep the object off that setting. **Deaf** makes a monster wait until it sees the player instead of coming when it hears shots. **Height above floor** is for things that float or hang. In Hexen an object also has **For the Fighter**, **For the Cleric** and **For the Mage**: the heroes it is in the map for, since Hexen gives each its own weapons and pieces.
 
 The Guide chapter "Monsters, items and difficulty" practises this; see [Learning Tools](Learning-Tools).
 

@@ -43,8 +43,9 @@ Click outside the map so nothing is selected. The Inspector shows **MAP SETTINGS
 | **Music** | The music for this map: the game's own, or any of the game's tracks. |
 | **Sky** | The sky over the map: the game's own, or any sky the game has. |
 | **After the exit** | Where the exit leads: the game's next map, another map of your project, or "The game ends". |
+| **Hub** | GZDoom: the hub the map is in. The maps of one hub keep their state while the player goes between them (doors opened, monsters killed, items picked up), and the player keeps their keys until leaving it, as in Hexen. Choose the game's own, no hub, another of the game's hubs, or a hub of your project's own; each choice names its maps. |
 
-These are written to `zmapinfo.txt` in your project, which GZDoom reads with the map. If your project holds a `zmapinfo.txt` that WadSmith did not write, WadSmith leaves it alone and says so here.
+A Hexen map keeps the rest of its settings from Hexen's own list: its number, its hub, its skies and its lightning. These are written to `zmapinfo.txt` in your project, which GZDoom reads with the map. If your project holds a `zmapinfo.txt` that WadSmith did not write, WadSmith leaves it alone and says so here.
 
 On a remixed map, a "Plays like the original" line lists the behaviour switches GZDoom turns on for the original map. The remix asks for the same ones, so it plays the same.
 

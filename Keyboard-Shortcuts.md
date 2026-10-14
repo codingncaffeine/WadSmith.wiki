@@ -77,6 +77,10 @@ Every command with a shortcut is listed here, taken from the command palette (Ct
 | --- | --- | --- |
 | Preferences | `Ctrl+,` | `F5` |
 
+## Your own keys
+
+In the command palette (Ctrl+K), pick a command and press `Alt+Enter`, then the key you want: it becomes the command's key on the plan, in its tooltips and in the palette. A command that had that key loses it, and the palette says so. `Esc` keeps the old key and `Backspace` leaves none. Preferences puts the preset's keys back.
+
 ## Other keys and mouse actions
 
 These are not commands in the palette.

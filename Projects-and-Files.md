@@ -8,7 +8,7 @@ The start screen has **Plays in** beside **Start a map**, and Map settings (clic
 - **Vanilla Doom (Chocolate Doom)** - the 1993 engine's format and limits, as Chocolate Doom and the DOS game play it.
 - **Limit-removing (Crispy Doom)** - the same format without the engine's limits, as Crispy Doom plays it.
 
-With a classic target the project keeps its map in the classic format, written back from the editor through GZDoom's own table of what each classic line type means; the editor is the same either way. Problems lists anything on the map that has no classic type (an action only GZDoom has), so nothing is dropped in silence. GZDoom plays the classic file as it is; the node builder the classic ports need, their limits as checks and playing in the port itself are still to come.
+With a classic target the project keeps its map in the classic format, written back from the editor through GZDoom's own table of what each classic line type means; the editor is the same either way. Problems lists anything on the map that has no classic type (an action only GZDoom has), so nothing is dropped in silence. WadSmith builds the nodes the classic ports need, checks their limits in Problems, and plays the map in the port itself; see [Exporting and Classic Ports](Exporting-and-Classic-Ports).
 
 ## What a project is
 
@@ -18,14 +18,27 @@ A project folder holds:
 
 | What | Where |
 | --- | --- |
-| The project's record | `wadsmith.json` - the project's name, its game, when it was made, and for each map its name, music, sky, next map and where it came from (new, remix or import) |
+| The project's record | `wadsmith.json` - the project's name, its game, when it was made, and for each map its name, music, sky, next map, hub and where it came from (new, remix or import) |
 | Your maps | `maps/SLOT.wad`, one file per map, in GZDoom's own map format |
-| Map settings | `zmapinfo.txt`, written when a map's name, music, sky or next map differs from the game's |
+| Map settings | `zmapinfo.txt`, written when a map's name, music, sky, next map or hub differs from the game's |
 | Borrowed textures | `textures/` and `flats/` - pictures copied in from your other games |
 | Prefabs | a folder of saved rooms and things |
 | Versions | `.wadsmith/versions/SLOT/` |
 
 New projects go in a `WadSmith` folder inside your Documents folder: "My map", "My map 2" and so on for new maps, and "GAME SLOT remix" for remixes. A remix is your own copy; the game's files are never changed.
+
+## A project's maps
+
+The map's slot button in the top bar opens the list of the project's maps, to open another, and:
+
+- **New map** - one lit room in the game's first empty slot.
+- **Copy this map** - a copy in another slot.
+- **Move this map** - to a chosen empty slot. Its kept versions, and every exit that led to it, follow.
+- **Delete this map** - its file is kept in the project's `.wadsmith/deleted` folder. A project keeps at least one map.
+
+## Files WadSmith writes
+
+With nothing selected, the Inspector's **Files WadSmith writes…** shows the files WadSmith writes into the project for GZDoom (`zmapinfo.txt`, ANIMDEFS, SNDINFO, MODELDEF, KEYCONF, `zscript.txt` and its classes), each coloured and read-only, to read or copy. WadSmith writes them again from your choices, so change the choices rather than the files.
 
 ## Opening a project
 

@@ -20,6 +20,8 @@ When you choose, WadSmith exports the whole project in the background and lists 
 
 Lines in red stop the game with an error. Vanilla stops on an object number, a picture or a room effect it does not know. Change those before you share the file. The other lines play, without the thing named: a sloped floor is flat, coloured light is white, and so on.
 
+For a vanilla port the list also names the rooms from which a view would overflow vanilla Doom's limits, as Problems does. Sliding and swinging doors are GZDoom's and Hexen's: a Doom-format file lists them, and vanilla stops on them.
+
 **Save as…** saves the very file the list was read from.
 
 ## What WadSmith changes so it survives

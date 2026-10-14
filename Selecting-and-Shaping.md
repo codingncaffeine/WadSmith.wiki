@@ -64,6 +64,8 @@ Select a room, or several things, and the Inspector shows **MOVE AND SHAPE**:
 
 Ctrl+K has **Snap the selection to the grid**, **Line the corners up evenly** and **Space the corners round a circle**.
 
+A corner's Inspector has **Disconnect the rooms that touch here**: rooms that meet only at that corner each get a corner of their own, pulled a few units into their rooms, so they no longer touch (Ctrl+K: **Disconnect the rooms at a corner**). A corner that closes a room round it is left whole, with the reason.
+
 A wall's Inspector has **Split it in half**. A room's has **Swap the floor and ceiling pictures**, with how each is shifted, turned and lit.
 
 ## Find and replace

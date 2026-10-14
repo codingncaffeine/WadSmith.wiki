@@ -20,6 +20,7 @@ The **Problems** button in the status bar shows "No problems" or the count. Clic
 - A key cannot be reached from the player start, because every way to it goes through a locked door the player cannot open first.
 - A key door can never open, because the map has no key of that colour.
 - After a Play: the game had no texture of a given name and drew a checkerboard.
+- A polyobject's spot or anchor names a polyobject the game cannot place. The fix is **Take it out**.
 
 **Warnings:**
 
@@ -39,8 +40,9 @@ The **Problems** button in the status bar shows "No problems" or the count. Clic
 - For a map that plays in vanilla Doom, there are fewer than four deathmatch starts.
 - For a map that plays in vanilla Doom, see-through middle pictures are made of overlapping patches, which vanilla Doom smears (the Medusa effect). The fix is **Take the middle pictures off**.
 - Solid walls show more of their picture than it has, or see-through parts of it (tutti-frutti).
+- For a map that plays in vanilla Doom, a player can see more floors and ceilings, pieces of wall, objects or openings at once than vanilla Doom draws, from the rooms named: the game stops with "no more visplanes" there, or walls and objects go missing. Fewer different heights, lights and floor pictures in sight fixes the first.
 
-The key checks apply to maps that use Doom's keys.
+The key checks use each game's own keys. In Hexen, and in any map in a hub, a door whose key is on another map of the hub is no problem.
 
 ## From start to exit
 

@@ -8,17 +8,29 @@ Pick **Door** (D) and click the dashed line where two rooms meet. A door is buil
 
 Inspector settings:
 
+- **Opens** - **Upward** (its ceiling rises, as Doom's doors do), **Slides aside** or **Swings** (as Hexen's doors do; see [Sliding and swinging doors](#sliding-and-swinging-doors)), and in Strife **Like Strife's doors** (the game's sliding door pictures, which slide open). Ctrl+K has **Make the door slide aside**, **Make the door swing** and **Make the door open upward** for the selected door.
 - **Speed** - Normal or Fast.
 - **After opening** - Closes again, or Stays open.
-- **Locked with** - the key the player needs (Doom family maps). The card or the skull of that colour both work.
+- **Locked with** - the key the player needs, from the game's own keys: Doom's cards and skulls (the card or the skull of that colour both work), Heretic's three keys, Hexen's eleven keys, and Strife's keys and passes.
 - **Monsters open it too**, **Starts open**.
-- **Looks like** - a strip of the game's own door pictures; right-clicking the door on the plan offers the same. The doorway takes the picture's height: the wall shows above a short door, and a tall one fills the doorway.
+- **Looks like** - a strip of the game's own door pictures, in every game; right-clicking the door on the plan offers the same. The doorway takes the picture's height: the wall shows above a short door, and a tall one fills the doorway.
 - **Locking it** - drag a key from the Objects shelf onto the door, right-click the door and pick **Lock with the red key**, or choose under **Locked with**. The key itself then goes somewhere the player reaches first (**Place the red key...** under the door's settings puts it where you click next).
 - **Opens to** and **Opened from** - what the door does, shown for information.
 
 When the map has no key of that colour yet, **Place the ... key** puts one where the player reaches it first; otherwise **Select its key** finds it.
 
 **Remote doors:** press **Add a switch that opens it**, then click a solid wall. Part of it becomes a switch, and the door gets a tag.
+
+## Sliding and swinging doors
+
+In a GZDoom project any door can slide aside or swing open instead of rising: select it and choose under **Opens**. WadSmith builds it the way Hexen does, as a polyobject: the door's walls are kept in a small pen below the map and carried into the doorway when the map starts. The plan draws the door in gold where it stands, and the 3D view shows it there.
+
+- **Two halves that part** - a double door: two halves that slide apart into the walls either side, or swing open together.
+- **Slides toward** - which end of the doorway it slides into, by the compass. There must be wall there as wide as the door.
+- **Swings into** - which side of the doorway it swings into. GZDoom draws a swinging door as tall as the room it swings into, so its doorway is that room's height.
+- **Speed**, **After opening**, **Looks like**, **Locked with**, **Monsters open it too** and **Add a switch that opens it** work as for any door.
+
+Turning, mirroring, copying or deleting the room keeps the door whole. The classic ports have no polyobjects, so a classic project offers only doors that rise. Hexen's own polyobjects, the ones its scripts move, show where they stand too and say what they are when you point at them; Problems names a polyobject the game cannot place.
 
 ## Switches
 

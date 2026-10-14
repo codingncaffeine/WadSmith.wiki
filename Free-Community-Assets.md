@@ -30,6 +30,15 @@ While WadSmith has not found them, **Freedoom (free)** and **Blasphemer (free)**
 
 Every download keeps its credits: who made it, where it came from and what its author allows, in the project's `credits` folder, one file each. They travel with an exported `.pk3`. Some community assets reuse art from other games; their credits say so, so read them before you share a map.
 
+## The sources
+
+These are the work of the people and sites that share them:
+
+- [Realm667](https://www.realm667.com) - the community's repository of monsters, weapons, items, props and textures, each by its own authors.
+- [The idgames archive](https://www.doomworld.com/idgames/), reached through [Doomworld](https://www.doomworld.com)'s public API and downloaded from its mirrors at [Michigan Tech's Linux Users Group](https://mirrors.lug.mtu.edu/idgames/), [youfailit.net](https://youfailit.net/pub/idgames/) and [infania.net](https://ftpmirror1.infania.net/pub/idgames/) - the home of the texture packs.
+- [The Doom Wiki](https://doomwiki.org) - its list of the community's texture packs, each by its own authors.
+- [Freedoom](https://freedoom.github.io) and [Blasphemer](https://github.com/Blasphemer/blasphemer) - free games under the BSD licence.
+
 ## Where downloads are kept
 
 Lists are kept for a week, pictures and downloads for good, in WadSmith's data folder under `library`. A download is made once and used by every project. With the internet off, WadSmith shows what it already has.
