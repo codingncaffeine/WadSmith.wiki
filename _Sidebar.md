@@ -10,6 +10,7 @@
 - [Things, Textures and Shelves](Things-Textures-and-Shelves)
 - [Free Community Assets](Free-Community-Assets)
 - [Models, Pictures and Skies](Models-Pictures-and-Skies)
+- [Sounds, Signs and Screens](Sounds-Signs-and-Screens)
 - [The 3D View](The-3D-View)
 - [Playing Your Map](Playing-Your-Map)
 - [Problems, Progression and Balance](Problems-Progression-and-Balance)

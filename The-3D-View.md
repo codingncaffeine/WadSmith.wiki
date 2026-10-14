@@ -14,6 +14,21 @@ The three buttons at the top left of the 3D view choose how the camera moves.
 
 Home shows the whole map. With the Doom Builder key preset, movement is on E S D F instead of WASD (see [Keyboard Shortcuts](Keyboard-Shortcuts)).
 
+## Tools in the 3D view
+
+The tool column on the left of the map area works in the 3D view as on the plan. The status line says what the chosen tool would do where the pointer is.
+
+- **Room:** drag on a floor to draw a room (Shift makes it square, Ctrl round). Drag away from a solid wall to pull a new room out of it, sharing the wall.
+- **Door** and **Window:** click near the opening between two rooms. Drag along it to choose the width.
+- **Stairs:** drag across a floor from the bottom to the top.
+- **Switch:** click the door or lift it works, then the solid wall where it goes.
+- **Teleport:** click the room to step on, then where the player arrives.
+- **Light:** click a spot. **Measure:** drag across a floor.
+
+## Handles
+
+With **Select**, what you have selected shows small squares in the 3D view. Drag a room's corners or a wall's ends across the floor, a wall face's middle square to slide the wall sideways, or a window's top and bottom squares to move its head and sill. Hold Shift to move freely instead of on the grid. Each drag is one undo step.
+
 ## Editing in 3D
 
 - **Drop** a texture on a wall, floor or ceiling, and an object on a floor.

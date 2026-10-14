@@ -4,7 +4,7 @@ You can bring your own models, pictures and skies into a map. Everything you bri
 
 ## 3D models
 
-Click **Add a 3D model...** on the **Objects** shelf, or drop a model file on the plan or the 3D view. WadSmith reads:
+Click **Add a 3D model or picture...** on the **Objects** shelf, or drop a model file on the plan or the 3D view. WadSmith reads:
 
 - OBJ, glTF and GLB, MD3 and IQM models. glTF models are taken as metres.
 - Quake's MDL and MD2 models, in Quake's own colours, read from your own copy of Quake.
@@ -30,7 +30,21 @@ A set of block textures, with files named like NAME_top, NAME_side and NAME_bott
 
 ## Pictures
 
-Click **Add a picture or material...** on the **Textures** shelf. It takes PNG, JPEG, WebP, TGA and BMP pictures, and animated GIFs. Each one is a tile under **Your pictures**. GIFs play in the 3D view.
+Click **Add a picture or material...** on the **Textures** shelf. It takes PNG, JPEG, WebP, TGA and BMP pictures, and animated GIFs. Each one is a tile under **Your pictures**. Moving pictures play on the plan and in the 3D view, at their own pace.
+
+You can also drop a picture file straight from your file manager onto a wall or into a room, on the plan or in the 3D view, or copy a picture anywhere and press **Ctrl+V** with a wall face or a room selected.
+
+## Videos
+
+A video (MP4, WebM, MKV, MOV or AVI) comes in the same ways as a picture. WadSmith takes its first ten seconds at ten frames a second, at most 320 pixels across, and it plays like a GIF. This needs ffmpeg installed; WadSmith says so if it is missing.
+
+## Pictures as decorations
+
+A picture or GIF given to **Add a 3D model or picture...** on the Objects shelf becomes a decoration: an object that shows the picture from every side, standing on its bottom edge. It waits under **Your pictures** on the Objects shelf. A tall picture stands 64 units tall; select a placed one and use **Stands** and **Blocks the way** in the Inspector to change every copy.
+
+## Editing a picture in another program
+
+Select a wall, floor or ceiling that shows one of your pictures. **Edit ... in another program** in the Inspector opens it in your usual picture program. Each time you save it there, WadSmith shows the new picture on the plan, in the 3D view and in the game.
 
 Where you drop a picture decides how it lands:
 
@@ -60,4 +74,4 @@ In the same map settings, **Bring in a Wolfenstein 3D level...** makes a map fro
 
 Models, pictures, skies and materials live inside the project folder. Send the project and the map arrives with everything it uses. See [Projects and Files](Projects-and-Files).
 
-See also [Things, Textures and Shelves](Things-Textures-and-Shelves) and [Playing Your Map](Playing-Your-Map).
+See also [Sounds, Signs and Screens](Sounds-Signs-and-Screens), [Things, Textures and Shelves](Things-Textures-and-Shelves) and [Playing Your Map](Playing-Your-Map).

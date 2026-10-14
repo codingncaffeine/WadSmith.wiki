@@ -34,6 +34,10 @@ Some things GZDoom writes its own way have a classic equivalent that plays the s
 - Boom and MBF21 get each map's name, music, sky and next map (a UMAPINFO lump). For Vanilla and Limit-removing, a map's own music is written as the song its slot plays (MAP01's D_RUNNIN), so it plays there too.
 - WadSmith builds the nodes the classic ports need. Corners and offsets with fractions are rounded to whole units.
 
+## The Share check
+
+If the project holds pictures, sounds or objects copied from a commercial game (Doom II, Heretic, Duke Nukem 3D and so on), the Export card says so, counted by game. That is fine for your own play and for friends who own those games. Before posting the map publicly, leave those things out. Copies from free games such as Freedoom and Blasphemer raise nothing.
+
 ## Play in a classic port
 
 The arrow beside **Play** has **Play in**: GZDoom, and each classic port installed for the map's game: Chocolate, Crispy, dsda-doom, Woof or Nugget Doom. With a port chosen, Play exports the map for it (the project's own target when the port plays that, the port's best otherwise) and starts the port on your map and difficulty.
