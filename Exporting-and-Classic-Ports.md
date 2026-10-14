@@ -6,7 +6,7 @@
 
 | Choice | File | Plays in |
 |---|---|---|
-| GZDoom and UZDoom | `.pk3` | GZDoom, UZDoom: the project exactly as it is |
+| UZDoom and GZDoom | `.pk3` | UZDoom, GZDoom: the project exactly as it is |
 | Vanilla | `.wad` | Chocolate Doom, the original DOS game, the 2024 re-release |
 | Limit-removing | `.wad` | Crispy Doom, Doom Retro, and every Boom port |
 | Boom | `.wad` | dsda-doom, Woof, Nugget Doom, PrBoom+ (complevel 9) |

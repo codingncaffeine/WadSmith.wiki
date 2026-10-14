@@ -4,7 +4,7 @@
 
 The start screen has **Plays in** beside **Start a map**, and Map settings (click outside the map so nothing is selected) has the same row:
 
-- **GZDoom** - everything WadSmith can make; the map is kept in GZDoom's own format (UDMF). The default.
+- **UZDoom and GZDoom** - everything WadSmith can make; the map is kept in their own format (UDMF). The default.
 - **Vanilla Doom (Chocolate Doom)** - the 1993 engine's format and limits, as Chocolate Doom and the DOS game play it.
 - **Limit-removing (Crispy Doom)** - the same format without the engine's limits, as Crispy Doom plays it.
 
