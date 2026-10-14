@@ -1,6 +1,6 @@
 # Playing Your Map
 
-Press F9, or the **Play** button at the top, to play the map in GZDoom, or in a classic port chosen under the arrow's **Play in**. This needs GZDoom installed; see [Installing](Installing).
+Press F9, or the **Play** button at the top, to play the map in UZDoom (or GZDoom), or in a classic port chosen under the arrow's **Play in**. This needs UZDoom or GZDoom installed; see [Installing](Installing), and [Preferences](Preferences) under **Engine** to choose which.
 
 ## Difficulty
 
@@ -23,7 +23,7 @@ The pre-flight check stops only for errors. Warnings are in the Problems list bu
 
 ## Play in a classic port
 
-**Play in**, in the arrow's menu, chooses GZDoom or a classic port installed for the map's game (Chocolate, Crispy, dsda-doom, Woof, Nugget Doom). A port plays the map exported for it; see [Exporting and Classic Ports](Exporting-and-Classic-Ports).
+**Play in**, in the arrow's menu, chooses the engine (UZDoom or GZDoom, named as found) or a classic port installed for the map's game (Chocolate, Crispy, dsda-doom, Woof, Nugget Doom). A port plays the map exported for it; see [Exporting and Classic Ports](Exporting-and-Classic-Ports).
 
 ## Play from here
 
@@ -51,4 +51,4 @@ On a remixed map, a "Plays like the original" line lists the behaviour switches 
 
 ## If Play does nothing
 
-If GZDoom is not found, WadSmith tells you how to install it. Editing still works. See [Troubleshooting](Troubleshooting).
+If no engine is found, WadSmith tells you where to get UZDoom for your system. Editing still works. See [Troubleshooting](Troubleshooting).

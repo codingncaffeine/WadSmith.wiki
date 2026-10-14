@@ -10,7 +10,7 @@ WadSmith is for people who have played these games but never made a map. Menus a
 
 ## Pages
 
-1. [Installing](Installing) - get WadSmith, GZDoom and a game
+1. [Installing](Installing) - get WadSmith, UZDoom and a game
 2. [First Steps](First-Steps) - the start screen and a first played map
 3. [The Editor Window](The-Editor-Window) - every part of the screen
 4. [Building Rooms](Building-Rooms) - shapes, heights, steps, ramps, symmetry

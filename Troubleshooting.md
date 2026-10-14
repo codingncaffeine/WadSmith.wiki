@@ -1,11 +1,11 @@
 # Troubleshooting
 
-## GZDoom is not found
+## No game engine is found
 
-If Play says "GZDoom is not installed", install it, then press Play again. Editing works meanwhile. Remixing a game's own map needs GZDoom too, because WadSmith reads the engine's own rules for what each line does.
+If Play says "No game engine was found to play in", install UZDoom (or GZDoom), then press Play again. Editing works meanwhile. Remixing a game's own map needs one too, because WadSmith reads the engine's own rules for what each line does.
 
-- Install it from your distribution (the package is `gzdoom`; on Debian and Ubuntu, `sudo apt install gzdoom`), or from Flathub as `org.zdoom.GZDoom`.
-- WadSmith looks for `gzdoom` or `uzdoom` on your path, and for the Flathub GZDoom. UZDoom works too.
+- On Linux: from Flathub as `org.zdoom.UZDoom`, the AppImage from UZDoom's releases, or on Arch `uzdoom-bin` from the AUR. On Windows: the zip from UZDoom's releases, or `winget install UZDoom.UZDoom`.
+- Installed somewhere WadSmith does not look? Choose it in [Preferences](Preferences), under **Engine**: the `uzdoom` or `gzdoom` program (`uzdoom.exe` on Windows), an AppImage, or a Flatpak's command.
 
 See [Installing](Installing).
 

@@ -1,6 +1,6 @@
 # Installing
 
-WadSmith runs on Linux, under both X11 and Wayland, and on Windows 10 and 11 (64-bit). You need WadSmith itself, GZDoom to play maps, and a game to make maps for.
+WadSmith runs on Linux, under both X11 and Wayland, and on Windows 10 and 11 (64-bit). You need WadSmith itself, UZDoom (or GZDoom) to play maps, and a game to make maps for.
 
 ## Install WadSmith
 
@@ -16,13 +16,18 @@ WadSmith runs on Linux, under both X11 and Wayland, and on Windows 10 and 11 (64
 
 Start it with `wadsmith` or from `WadSmith` in your applications menu (the `.deb` and the AUR package add both). The tarball is started with `./wadsmith`. The command-line tool `wadsmith-cli` is installed beside it (`./wadsmith-cli` in the tarball); see [Command Line](Command-Line).
 
-## Install GZDoom
+## Install UZDoom
 
-GZDoom plays your maps. Install it from your distribution (the package is called `gzdoom` on Arch and on Debian and Ubuntu; on Debian and Ubuntu that is `sudo apt install gzdoom`) or from Flathub as `org.zdoom.GZDoom`.
+UZDoom plays your maps. It carries on GZDoom, which is no longer developed; GZDoom works too, and WadSmith uses it when UZDoom is not installed.
 
-WadSmith finds GZDoom by itself, whichever way you installed it. It looks for `gzdoom` or `uzdoom` on your path, and for the Flathub GZDoom. UZDoom works too.
+- **Any Linux:** from Flathub, `flatpak install flathub org.zdoom.UZDoom`, or the AppImage from [UZDoom's releases](https://github.com/UZDoom/UZDoom/releases/latest). An AppImage you have never started is not marked as a program yet: choose it in [Preferences](Preferences), under **Engine**, and WadSmith marks it for you.
+- **Arch Linux:** the AUR package `uzdoom-bin`.
+- **Debian and Ubuntu:** the Flatpak or the AppImage; there is no UZDoom package in the distribution.
+- **Windows:** the zip from [UZDoom's releases](https://github.com/UZDoom/UZDoom/releases/latest), unpacked anywhere, or `winget install UZDoom.UZDoom`, or Scoop's games bucket.
 
-Install GZDoom before you start mapping: WadSmith reads the names of the monsters, items and other objects from GZDoom's own data file, so without it the Objects shelf is empty and Play has nothing to run. Drawing rooms, textures and everything else works without it.
+WadSmith finds UZDoom by itself, whichever way you installed it: on your path and where packages put it, the Flatpak, an AppImage in Applications, AppImages, Downloads, the desktop or Games, and on Windows where winget, Scoop or Chocolatey put it, or an unzipped folder in Downloads, the desktop or a Games folder. UZDoom comes first, then GZDoom. If yours is somewhere else, choose it in [Preferences](Preferences), under **Engine**.
+
+Install it before you start mapping: WadSmith reads the names of the monsters, items and other objects from the engine's own data file, so without one the Objects shelf is empty and Play has nothing to run. Drawing rooms, textures and everything else works without it.
 
 ## Get a game
 

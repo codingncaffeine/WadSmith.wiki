@@ -32,6 +32,16 @@ WadSmith looks in the usual places for your games by itself, where GZDoom's own 
 - **Add a folder...** - tell WadSmith about a folder that holds your games.
 - **Remove** beside a folder - WadSmith stops looking in it. The games in it are not touched.
 
+## Engine
+
+The game Play and the game's view start your map in. WadSmith looks for UZDoom first, then GZDoom, wherever their packages put them, and the list shows each one found and where it is.
+
+- **The one found first** - follows what is installed: UZDoom when it is there, else GZDoom.
+- An engine in the list - Play always starts that one. The Objects shelf reads that engine's own data for the next map you open.
+- **Choose...** - point WadSmith at an engine it did not find: the `uzdoom` or `gzdoom` program (`uzdoom.exe` on Windows), an AppImage of either, or a Flatpak's command. An AppImage not yet marked as a program is marked for you.
+
+If the engine you chose is moved or removed, Preferences says so, and Play starts the one found first until you choose another.
+
 ## Maps made for you
 
 Where [Make Me a Map](Make-Me-A-Map) puts the maps it makes: the **Made maps** folder inside WadSmith's projects folder until you choose another. Each map is a folder of its own, listed under **Your maps** for its game with your other maps.
