@@ -4,15 +4,15 @@ The 3D view is a picture of your map matched to GZDoom's own. Use the **2D / Spl
 
 ## Orbit, Fly and Walk
 
-The three buttons at the top left of the 3D view choose how the camera moves.
+The three buttons at the top left of the 3D view choose how the camera moves. The view opens in **Fly**, standing at the player start's eyes and facing its way, as the game starts the map; Play From Here (Shift+F9) starts the player where the camera stands.
 
 | Mode | What it does | Keys |
 | --- | --- | --- |
 | **Orbit** | Turn around the map like a model on a table. | Drag to turn, right-drag to move, scroll to come closer. |
-| **Fly** | Move freely through the map. | Drag to look, WASD to move, Q down, E up, Shift for speed. |
+| **Fly** (the default) | Move freely through the map, through walls and floors. | Drag to look, WASD to move, Q down, E up, Shift for speed. |
 | **Walk** | Walk as the player does: eye height, up steps, stopped by walls. | Drag to look, WASD to move, Shift to run. |
 
-Home shows the whole map. With the Doom Builder key preset, movement is on E S D F instead of WASD (see [Keyboard Shortcuts](Keyboard-Shortcuts)).
+Home turns to Orbit and shows the whole map. With the Doom Builder key preset, movement is on E S D F instead of WASD (see [Keyboard Shortcuts](Keyboard-Shortcuts)).
 
 ## Tools in the 3D view
 
