@@ -42,7 +42,7 @@ The status bar shows this, or the reason WadSmith gives, when a change could not
 ## Where the log is
 
 - WadSmith: `~/.local/state/wadsmith/logs/wadsmith.log`. Earlier runs are kept beside it, numbered. With `--portable DIR` it is `DIR/state/logs/wadsmith.log`.
-- The last game run: `~/.local/share/wadsmith/engine/last-play.log` (under `DIR/data` in portable mode).
+- The last game run: in `~/.local/share/wadsmith/engine/` (under `DIR/data` in portable mode), `log-last-play.txt` from UZDoom, `last-play` from GZDoom.
 
 Run `wadsmith --version` to see which version you have. See [Projects and Files](Projects-and-Files).
 
