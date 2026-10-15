@@ -21,6 +21,12 @@ When the map has no key of that colour yet, **Place the ... key** puts one where
 
 **Remote doors:** press **Add a switch that opens it**, then click a solid wall. Part of it becomes a switch, and the door gets a tag.
 
+**Clicking a door:** any part of it - the door, the short frame either side, its sides, or its face in the 3D view - selects the door, and the Inspector shows its settings (with what you clicked below them).
+
+**Deleting a door:** select it and press **Delete** (or **Delete this door** at the bottom of the Inspector). The door and its frames go, and the wall it stood in closes up like the wall beside it, with the same textures on each side. To put a different door there, pick **Door** and click that wall: the new door goes through it, from one room to the other. A switch that opened the deleted door does nothing afterwards.
+
+**Pieces of wall:** the wall either side of a door is a piece of wall closed from floor to ceiling. Deleting one of its faces opens that piece up: it joins the room beside it, which keeps its floor and ceiling.
+
 ## Sliding and swinging doors
 
 In a GZDoom project any door can slide aside or swing open instead of rising: select it and choose under **Opens**. WadSmith builds it the way Hexen does, as a polyobject: the door's walls are kept in a small pen below the map and carried into the doorway when the map starts. The plan draws the door in gold where it stands, and the 3D view shows it there.

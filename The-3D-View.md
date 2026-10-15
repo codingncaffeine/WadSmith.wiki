@@ -27,7 +27,9 @@ The tool column on the left of the map area works in the 3D view as on the plan.
 
 ## Handles
 
-With **Select**, what you have selected shows small squares in the 3D view. Drag a room's corners or a wall's ends across the floor, a wall face's middle square to slide the wall sideways, or a window's top and bottom squares to move its head and sill. Hold Shift to move freely instead of on the grid. Each drag is one undo step.
+With **Select**, a click picks the wall face, floor, ceiling or thing under the pointer; **Shift+click** adds more or takes one back. A texture let go on one of the picked walls or floors goes on all of them and nothing else, and **Delete** deletes what is picked. A click on any part of a door picks the door, with its settings in the Inspector.
+
+What you have selected shows small squares in the 3D view. Drag a room's corners or a wall's ends across the floor, a wall face's middle square to slide the wall sideways, or a window's top and bottom squares to move its head and sill. Hold Shift to move freely instead of on the grid. Each drag is one undo step.
 
 ## Editing in 3D
 

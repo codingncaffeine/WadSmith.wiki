@@ -50,6 +50,8 @@ The Guide chapter "Monsters, items and difficulty" practises this; see [Learning
 
 A texture dropped on a wall covers the **whole straight wall**, including the pieces a door, a window or a switch cut it into (a switch keeps its own picture). Hold **Shift** as you let go and it covers just **a section as wide as the picture**, where you dropped it: good for a sign, a panel or a light set into a long wall. While you drag, the plan outlines what will change and the hint at the bottom says which.
 
+To change just some walls or floors, pick them first in the 3D view: click one and **Shift+click** the others. A texture let go on any of them goes on all of them and nothing else, and they stay picked; the Inspector's **Texture** (for walls) or **Floor picture** and **Ceiling picture** (for floors) set them the same way, and **Delete** deletes them.
+
 ## Free community assets
 
 After your games, the chooser lists free sources: Realm667's monsters, weapons, items and props on the Objects shelf, the community's texture packs on the Textures shelf, and Freedoom and Blasphemer while you do not have them. Drag one in and it is downloaded and copied into your project with its credits. See [Free Community Assets](Free-Community-Assets).
