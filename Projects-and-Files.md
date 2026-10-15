@@ -46,7 +46,11 @@ With nothing selected, the Inspector's **Files WadSmith writes…** shows the fi
 - Pick one from **RECENT**.
 - Start WadSmith with the folder: `wadsmith PROJECT_FOLDER`.
 
-A folder without `wadsmith.json` is not a project. A project saved by a newer WadSmith asks you to update.
+A folder without `wadsmith.json` is not a project: opened anyway, a folder holding WADs, PK3s or ZIPs with maps offers those maps, as **Open a map file...** does. A project saved by a newer WadSmith asks you to update.
+
+## Opening a friend's map
+
+**Open a map file...** at the top of the start screen opens a WAD, PK3 or ZIP from anywhere. WadSmith matches its maps to your games (by their names, E1M1 for Doom, MAP01 for Doom II, and the textures they use), opens a single map at once and offers several to pick from. Your changes become a project of your own; the file is never changed and is loaded with your map, so its own textures and things are there. Asking your friend for their project folder instead keeps everything WadSmith knows about it, versions and map settings included.
 
 ## Nothing needs saving
 

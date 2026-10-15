@@ -36,7 +36,8 @@ The status bar shows this, or the reason WadSmith gives, when a change could not
 
 ## A project will not open
 
-- "Is not a WadSmith project": the folder has no `wadsmith.json`. Pick the project folder itself.
+- "Is not a WadSmith project": the folder has no `wadsmith.json`; WadSmith makes that file in every project. Pick the project folder itself. To edit a WAD someone gave you, use **Open a map file...** (or put it in a folder and open that: its maps are offered).
+- "No longer in …": the map's file was moved or deleted after WadSmith found it. WadSmith looks again by itself; a file moved into one of your game folders is listed again where it is now.
 - "Saved by a newer WadSmith": update WadSmith.
 
 ## Where the log is
