@@ -40,7 +40,7 @@ Turning, mirroring, copying or deleting the room keeps the door whole. The class
 
 ## Switches
 
-A switch's Inspector has **Select what it works on** (dashed lines join it to its targets), **Works again and again**, and **Not a switch**.
+A switch's Inspector has **Select what it works on** (dashed lines join it to its targets), **Works again and again**, and **Not a switch**. Click it on the plan or in the 3D view, or click the alcove it sits in. **Delete** takes the switch away and gives back the wall it was set into: the alcove closes up, and the wall is one wall again with the texture of the wall beside it. Exit switches go the same way.
 
 ## Lifts
 
@@ -52,7 +52,7 @@ Pick **Stairs** (S) and drag from the bottom of a staircase to the top. WadSmith
 
 ## Windows
 
-Pick **Window** (W) and drag along a wall, or click it. Settings: **Sill height** (more than 24 above a floor, the player cannot climb in), **Top height**, and **Nothing walks or flies through**.
+Pick **Window** (W) and drag along a wall, or click it. Settings: **Sill height** (more than 24 above a floor, the player cannot climb in), **Top height**, and **Nothing walks or flies through**. Any part of a window, its wall or its face in the 3D view, selects the window. **Delete** takes it away and the wall it was in closes up like the wall beside it.
 
 ## Secrets
 
