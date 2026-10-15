@@ -94,6 +94,7 @@ wadsmith-cli generate --project=GrimKeep --game=heretic --maps=5 --keys=3 --boss
 - `--size=small|medium|large|huge`, `--style=base|caves|castle|mixed`, `--outdoors=none|some|lots`.
 - `--challenge=0..1`, `--keys=0..3`, `--bosses=0..3`, `--maps=1..8` (an episode).
 - `--without=secrets,stairs,lifts,teleporters,dark,ambushes,decorations,traps,hazards` - leaves those out.
+- `--games=FOLDER` - where the base game is, if not in GZDoom's or WadSmith's folders. With the game found, each door stands in a doorway as tall as its picture, as on the page; without it, doors are as tall as their passages.
 - `--script` - prints the edit script the map is built from.
 
 Things from your other games are chosen on the page, which can copy them in; the command line uses the base game's own.
