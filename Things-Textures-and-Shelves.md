@@ -14,7 +14,7 @@ Groups: **All**, **Used in this map** (the pictures on this map's walls, floors 
 
 - Drop a picture on a wall, a floor or a ceiling, on the plan or in the 3D view.
 - The chooser above the shelf shows the textures of your other games WadSmith found. Drop one and it is copied into this project, in its own colours. The project remembers where each came from.
-- The textures of your add-ons (a texture pack such as OTEX) are among the game's own; see [Projects and Files](Projects-and-Files).
+- The textures of your add-ons (a texture pack such as OTEX) are among the game's own, and the monsters and objects they define are on the Objects shelf; see [Projects and Files](Projects-and-Files).
 - **New rooms look like** (at the top of the tab) chooses the look of new rooms. See [Building Rooms](Building-Rooms).
 - You can also type a texture name in the Inspector, under **Texture**, **Upper texture**, **Floor texture** and the like.
 

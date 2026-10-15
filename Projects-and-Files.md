@@ -47,7 +47,7 @@ A project can load files of yours with its game, before itself: a texture pack s
 - **Add a WAD or PK3…** and **Add a folder…** bring one in. The map closes, keeping your changes, and opens again with it.
 - **Take out NAME** stops loading it; the file stays where it is.
 
-Their textures are on the Textures shelf, and Play loads them in the same order. Monsters and other objects an add-on brings are not on the Objects shelf yet; GZDoom has them when you play. The project keeps where an add-on is, not a copy, so a copy of the project on another computer needs it too, and Export lists it as a file the map plays over. A game's own WAD is not an add-on: its textures are on the shelf's game chooser, copied in when you use them. A map pack a project was started from is listed here as well.
+Their textures are on the Textures shelf, and Play loads them in the same order. The monsters and other objects an add-on defines (its ZScript or DECORATE, with the numbers its MAPINFO or DECORATE gives them) are on the Objects shelf by their names and kinds, and the plan and the 3D view draw them with their own pictures; one that replaces a game's own object (an imp, say) shows in its place. The Doom Builder notes in an actor's comments are read too: `//$Title` names it, `//$Category` puts it on its shelf, `//$Sprite` picks its picture. The project keeps where an add-on is, not a copy, so a copy of the project on another computer needs it too, and Export lists it as a file the map plays over. A game's own WAD is not an add-on: its textures are on the shelf's game chooser, copied in when you use them. A map pack a project was started from is listed here as well.
 
 ## Opening a project
 
