@@ -31,7 +31,11 @@ Below them is the **Mirror** button for symmetry. When a tool makes something th
 
 ## The plan (2D)
 
-Scroll to zoom at the pointer. Drag with the middle or right mouse button, or hold Space and drag with the left, to move around. The + and - keys zoom, and Home shows the whole map.
+Scroll to zoom at the pointer. Drag with the middle or right mouse button, or hold Space and drag with the left, to move around. The arrow keys scroll the plan when nothing is selected, and move what is selected a grid step when something is (Shift: one unit). The + and - keys zoom, and Home shows the whole map.
+
+While you draw a room corner by corner, each side shows its length, and the side to the pointer its angle too (0° is east, 90° north). While you drag corners or walls, the walls being stretched show their lengths.
+
+Dashed lines join what is selected, or under the pointer, to what it works on: a switch or a line walked over to its door or lift, a teleporter to where it sends, an object with an action of its own to what that action works on, an action on objects to the objects with that id, and a patrol route or a camera's path from stop to stop.
 
 ## 2D, Split and 3D
 
@@ -43,16 +47,17 @@ Scroll to zoom at the pointer. Drag with the middle or right mouse button, or ho
 
 Four tabs:
 
-- **Inspector** - what you selected and its settings. With nothing selected it shows **Explain this map**, the map settings and any groups.
+- **Inspector** - what you selected and its settings. With nothing selected it shows **Explain this map**, the map settings, the project's add-ons and any groups.
 - **Textures** - the game's textures, to drag onto walls, floors and ceilings.
 - **Objects** - monsters, items, decorations and prefabs. With **Show classic names** on, this tab is called Things.
-- **Versions** - copies of the map WadSmith kept, each with a picture.
+- **Versions** - this session's steps, and copies of the map WadSmith kept, each with a picture.
 
 See [Things, Textures and Shelves](Things-Textures-and-Shelves) and [Projects and Files](Projects-and-Files).
 
 ## The status bar
 
 - On the left, tips and what the pointer is over.
+- Where the pointer is on the plan: how far east (x) and north (y). Click it, or press Ctrl+G, for **Go to a point**: type a point and press Enter, and the plan shows it in the middle. With the 3D view alone, the camera stands there instead.
 - **What is this?** - point at anything to read what it is (Shift+F1).
 - **Guide** - the Guide's chapters.
 - **Problems** - shows "No problems" or the count; click to open the list. See [Problems, Progression and Balance](Problems-Progression-and-Balance).

@@ -7,8 +7,11 @@ Quick ways to pick many things at once, copy a look from one thing to another, a
 - **Ctrl+A** selects everything. When the Select tool picks one kind only (corners, walls, rooms or objects), it selects every one of that kind.
 - **Ctrl+I** selects the rest of the kinds you had selected instead.
 - **Ctrl+L** brings back the selection before the last one you replaced or cleared. Press it again to swap back.
+- A box drawn with the Select tool over empty space selects what is inside it. **Shift** adds what is inside to the selection, **Ctrl** takes it away, and **Ctrl+Shift** keeps only what is both selected and inside.
 
 Locked rooms and objects are left out.
+
+The arrow keys move what is selected a grid step (Shift: one unit). The presses of one run are one undo step; a pause, a click or any other key ends the run. With the Doom Builder keys, use Ctrl and an arrow.
 
 ## Select alike
 
@@ -50,6 +53,7 @@ A solid wall's picture pasted onto an opening goes on its upper and lower parts,
 - **[** makes the grid finer and **]** makes it coarser, from 1 to 1024 units. While you set it by hand, it is drawn all the time.
 - **Grid follows the zoom** in Ctrl+K hands it back to the zoom. It is 64, and gets finer as you come closer.
 - **Shift+Home** shows the selection.
+- **Ctrl+G**, or a click on the pointer's place in the status bar, opens **Go to a point**: type how far east (x) and north (y), press Enter, and the plan shows that point in the middle.
 - **'** (the quote key) on the plan puts the 3D view at the pointer. In Walk and Fly you stand there. In Orbit you turn round it.
 
 ## Move and shape

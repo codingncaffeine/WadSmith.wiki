@@ -40,6 +40,15 @@ The map's slot button in the top bar opens the list of the project's maps, to op
 
 With nothing selected, the Inspector's **Files WadSmith writes…** shows the files WadSmith writes into the project for GZDoom (`zmapinfo.txt`, ANIMDEFS, SNDINFO, MODELDEF, KEYCONF, `zscript.txt` and its classes), each coloured and read-only, to read or copy. WadSmith writes them again from your choices, so change the choices rather than the files.
 
+## Add-ons
+
+A project can load files of yours with its game, before itself: a texture pack such as OTEX, a map pack, any WAD or PK3 GZDoom loads, or a folder laid out as a PK3 is. With nothing selected, the Inspector lists them under **ADD-ONS**:
+
+- **Add a WAD or PK3…** and **Add a folder…** bring one in. The map closes, keeping your changes, and opens again with it.
+- **Take out NAME** stops loading it; the file stays where it is.
+
+Their textures are on the Textures shelf, and Play loads them in the same order. Monsters and other objects an add-on brings are not on the Objects shelf yet; GZDoom has them when you play. The project keeps where an add-on is, not a copy, so a copy of the project on another computer needs it too, and Export lists it as a file the map plays over. A game's own WAD is not an add-on: its textures are on the shelf's game chooser, copied in when you use them. A map pack a project was started from is listed here as well.
+
 ## Opening a project
 
 - **Open a project...** on the start screen, then pick the folder.
@@ -66,6 +75,8 @@ WadSmith keeps copies of the map, each with a small picture and a note on why:
 - the map as it was before you go back to an older copy.
 
 Open the **Versions** tab to see them. **Go back to this version** makes a copy the map again, and keeps the map as it is now as a version first, so you can come back to it. If the newest version already holds the map as it is, nothing new is kept.
+
+Above them, **This session's steps** lists every change since the map opened, by name and time, and the ones taken back with Undo, faded. Click one to put the map as it was just after it, back or forward. A new change after going back drops the steps that were taken back, as Redo would lose them. The latest 100 each way are listed; Undo reaches the rest.
 
 ## Where WadSmith keeps its own files
 

@@ -52,6 +52,7 @@ Every command with a shortcut is listed here, taken from the command palette (Ct
 | The game's view | `G in 3D` | `G in 3D` |
 | Put the 3D camera here | `'` | `'` |
 | Show the selection | `Shift+Home` | `Shift+Home` |
+| Go to a point… | `Ctrl+G` |  |
 | Finer grid | `[` | `[` |
 | Coarser grid | `]` | `]` |
 | Command palette | `Ctrl+K` or `Ctrl+Shift+P` | `Ctrl+K` or `Ctrl+Shift+P` |
@@ -90,9 +91,10 @@ These are not commands in the palette.
 | Action | How |
 | --- | --- |
 | Zoom | Scroll at the pointer, or `+` and `-` |
-| Move around | Drag with the middle or right button, or hold `Space` and drag with the left |
+| Move around | Drag with the middle or right button, or hold `Space` and drag with the left; the arrow keys scroll when nothing is selected (with Doom Builder keys, always) |
+| Move the selection | The arrow keys move it a grid step, `Shift` one unit; with Doom Builder keys, `Ctrl` and an arrow. A run of presses is one undo step |
 | Add to or remove from the selection | `Shift` and click |
-| Select inside a box | With Select, drag over empty space (`Shift` adds) |
+| Select inside a box | With Select, drag over empty space: `Shift` adds, `Ctrl` takes away, `Ctrl+Shift` keeps only what is in both |
 | Round room | Hold `Ctrl` while dragging with Room; `[` and `]` change the sides |
 | Room corner by corner | Click corners; click the first again to close, `Enter` to finish, `Backspace` takes back a corner |
 | Keep a side to 15 degrees | Hold `Shift` while placing a corner |
