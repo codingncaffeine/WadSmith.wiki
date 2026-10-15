@@ -2,7 +2,7 @@
 
 WadSmith is a map editor for Doom, Doom II, Heretic, Hexen and Strife, for Linux and Windows. You draw rooms, drop in doors, lifts, monsters and textures, and press one key to play what you built in GZDoom. Doors and lifts are things the editor understands, so you set them up with a click and change them afterwards in plain words. Your game files are only ever read, and your maps live in project folders of your own.
 
-This wiki covers version 0.1.0. WadSmith is early, so expect rough edges and tell us what you find in [GitHub Issues](https://github.com/codingncaffeine/WadSmith/issues).
+This wiki covers version 0.1.1. WadSmith is early, so expect rough edges and tell us what you find in [GitHub Issues](https://github.com/codingncaffeine/WadSmith/issues).
 
 ## Who it is for
 
